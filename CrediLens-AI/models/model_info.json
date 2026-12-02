@@ -1,0 +1,12 @@
+{
+  "model_name": "Logistic Regression",
+  "trained_at": "2026-12-01 04:06:33 UTC",
+  "versions": {
+    "python": "3.12.0",
+    "sklearn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  },
+  "dataset": "CrediLens synthetic demonstration dataset",
+  "is_synthetic": true
+}

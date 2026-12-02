@@ -1,0 +1,189 @@
+==========================================================================
+CrediLens AI - Windows setup guide for beginners
+==========================================================================
+Every command below is typed in the terminal INSIDE the project folder
+(the folder that contains app.py). Press Enter after each command.
+
+--------------------------------------------------------------------------
+1. EXTRACT THE ZIP FILE
+--------------------------------------------------------------------------
+ a) Find CrediLens_AI_Project.zip (for example in Downloads).
+ b) Right-click it -> "Extract All..." -> choose a folder such as
+    C:\Projects -> click "Extract".
+ c) You should now have a folder C:\Projects\CrediLens-AI that contains
+    app.py, requirements.txt, README.md and other files.
+
+--------------------------------------------------------------------------
+2. OPEN THE PROJECT FOLDER IN VS CODE
+--------------------------------------------------------------------------
+ a) Open Visual Studio Code.
+ b) File -> Open Folder... -> select the CrediLens-AI folder -> "Select Folder".
+ c) If VS Code asks "Do you trust the authors?", click "Yes, I trust the authors".
+ d) The file list on the left must show app.py directly (not inside
+    another folder). If it doesn't, open the inner folder instead.
+
+--------------------------------------------------------------------------
+3. OPEN THE TERMINAL
+--------------------------------------------------------------------------
+ In VS Code: menu Terminal -> New Terminal (or press Ctrl + ` ).
+ The prompt should end with ...\CrediLens-AI>
+
+--------------------------------------------------------------------------
+4. CHECK THAT PYTHON IS INSTALLED
+--------------------------------------------------------------------------
+    python --version
+
+ Expected: Python 3.10.x, 3.11.x or 3.12.x.
+ If you see "Python was not found" or an older version:
+   - Download Python 3.11 or 3.12 from https://www.python.org/downloads/
+   - In the installer, TICK "Add python.exe to PATH", then click Install Now.
+   - Close and reopen VS Code, then run  python --version  again.
+ (If "python" doesn't work but "py" does, use  py  instead of  python
+ in the commands below.)
+
+--------------------------------------------------------------------------
+5. CREATE A VIRTUAL ENVIRONMENT
+--------------------------------------------------------------------------
+    python -m venv venv
+
+ This creates a "venv" folder (takes ~20 seconds). Do this only once.
+
+--------------------------------------------------------------------------
+6. ACTIVATE THE VIRTUAL ENVIRONMENT
+--------------------------------------------------------------------------
+    venv\Scripts\activate
+
+ Success: the prompt starts with (venv).
+ If PowerShell says "running scripts is disabled on this system", run:
+    Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+ type Y, press Enter, then run  venv\Scripts\activate  again.
+ Alternative that always works: use the Command Prompt terminal
+ (the dropdown next to the + in the VS Code terminal) and run
+    venv\Scripts\activate.bat
+
+--------------------------------------------------------------------------
+7. INSTALL THE REQUIREMENTS
+--------------------------------------------------------------------------
+    python -m pip install --upgrade pip
+    python -m pip install -r requirements.txt
+
+ This downloads Streamlit, scikit-learn, SHAP, Plotly and the rest.
+ It can take 3-10 minutes. Wait until the prompt returns.
+
+--------------------------------------------------------------------------
+8. (OPTIONAL) TRAIN THE MODEL
+--------------------------------------------------------------------------
+ A trained model is already included in the models folder. To train a fresh
+ one (takes a few seconds):
+
+    python train_model.py
+
+ You will see the model comparison and test metrics printed.
+ To train on the included sample CSV instead:
+
+    python train_model.py --data data\sample_credit_data.csv
+
+--------------------------------------------------------------------------
+9. RUN THE APPLICATION
+--------------------------------------------------------------------------
+    streamlit run app.py
+
+ Your browser opens at http://localhost:8501. If it doesn't, copy that
+ address into the browser. (If Streamlit asks for an email on first run,
+ just press Enter to skip.)
+
+ Things to try:
+   - Credit Assessment -> click "Assess credit risk"
+   - Dashboard -> see your session history and download the CSV
+   - Model Insights -> metrics, confusion matrix, ROC curve, SHAP
+   - Data Upload -> upload data\sample_credit_data.csv and train on it
+
+--------------------------------------------------------------------------
+10. STOP THE APPLICATION
+--------------------------------------------------------------------------
+ Click in the terminal and press  Ctrl + C.
+ To leave the virtual environment afterwards:  deactivate
+
+ To start again later: open the folder in VS Code, open a terminal, run
+    venv\Scripts\activate
+    streamlit run app.py
+
+--------------------------------------------------------------------------
+11. (OPTIONAL) RUN THE TESTS
+--------------------------------------------------------------------------
+    python -m pip install -r requirements-dev.txt
+    python -m pytest
+
+ Expect "44 passed".
+
+--------------------------------------------------------------------------
+12. FIX COMMON ERRORS
+--------------------------------------------------------------------------
+ "python is not recognized"
+    -> Reinstall Python with "Add python.exe to PATH" ticked, or use  py
+       instead of  python.
+
+ "streamlit is not recognized"
+    -> The virtual environment is not active. Run  venv\Scripts\activate
+       then  python -m streamlit run app.py
+
+ "No module named 'src'" or "No module named 'streamlit'"
+    -> You are in the wrong folder or the venv is not active. Run  cd  into
+       the folder that contains app.py and activate the venv.
+
+ pip install fails with a build error / "Failed building wheel"
+    -> You may be using a very new Python (3.13+). Install Python 3.11 or
+       3.12, delete the venv folder (rmdir /s /q venv) and repeat steps 5-7.
+
+ "Port 8501 is already in use"
+    -> Run on another port:  streamlit run app.py --server.port 8502
+
+ Warning that the saved model was built with a different scikit-learn version
+    -> Harmless. The app retrains the demo model automatically. To refresh the
+       file yourself:  python train_model.py
+
+ The page looks unstyled or fonts look plain
+    -> Fonts load from Google Fonts and need internet. The app still works
+       offline with fallback fonts.
+
+ Browser shows an old version after you edit code
+    -> Press R in the browser (or click "Rerun"), or refresh the page.
+
+--------------------------------------------------------------------------
+13. UPLOAD THE PROJECT TO GITHUB
+--------------------------------------------------------------------------
+ a) Install Git from https://git-scm.com/download/win (default options).
+    Close and reopen VS Code. Check with:   git --version
+ b) Create a free account at https://github.com, then click
+    "+" -> "New repository". Name it CrediLens-AI, keep it empty
+    (do NOT add a README or .gitignore), click "Create repository".
+ c) Tell Git who you are (once per computer):
+        git config --global user.name "Your Name"
+        git config --global user.email "you@example.com"
+ d) In the VS Code terminal, inside the project folder:
+        git init
+        git add .
+        git commit -m "Initial commit: CrediLens AI"
+        git branch -M main
+        git remote add origin https://github.com/YOUR-USERNAME/CrediLens-AI.git
+        git push -u origin main
+    (Replace YOUR-USERNAME. When asked to sign in, follow the browser prompt.)
+ e) Refresh the GitHub page: your files should appear. The venv folder is
+    skipped automatically because of .gitignore.
+
+--------------------------------------------------------------------------
+14. DEPLOY ON STREAMLIT COMMUNITY CLOUD
+--------------------------------------------------------------------------
+ a) Go to https://share.streamlit.io and sign in with GitHub.
+ b) Click "Create app" -> "Deploy a public app from GitHub".
+ c) Repository: YOUR-USERNAME/CrediLens-AI   Branch: main
+    Main file path: app.py
+ d) Click "Advanced settings" and choose Python 3.11 (3.10-3.12 work).
+    No secrets are needed for this project.
+ e) Click "Deploy". The first build takes a few minutes. You get a public
+    link like https://your-app-name.streamlit.app
+ f) After you push changes to GitHub, the app updates automatically.
+ If the deployment shows an error, open "Manage app" -> logs, and compare with
+ the common errors above (usually a Python version or a missing file).
+
+Made by Akhankhya and Team

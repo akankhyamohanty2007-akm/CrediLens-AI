@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap');
+
+:root {
+  --ink: #0B1220; --panel: #121B2E; --panel-2: #172338; --line: #22304A;
+  --text: #E6ECF8; --muted: #8FA0BF; --gold: #E3B55B; --ice: #7FB2FF;
+  --low: #4FD1A5; --moderate: #E3B55B; --high: #FF6B6B;
+  --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --sans: 'Manrope', 'Segoe UI', system-ui, sans-serif;
+}
+
+html, body, [class*="css"], [data-testid="stAppViewContainer"] { font-family: var(--sans); }
+[data-testid="stAppViewContainer"] { background: radial-gradient(1200px 500px at 85% -10%, #16233D 0%, var(--ink) 60%); }
+[data-testid="stHeader"] { background: transparent; }
+#MainMenu, footer { visibility: hidden; }
+.block-container { padding-top: 2.2rem; padding-bottom: 1rem; max-width: 1180px; }
+
+h1, h2, h3 { font-family: var(--serif); letter-spacing: -0.01em; color: var(--text); }
+h1 { font-weight: 600; }
+h2, h3 { font-weight: 500; }
+
+/* Sidebar */
+[data-testid="stSidebar"] { background: var(--panel); border-right: 1px solid var(--line); }
+[data-testid="stSidebar"] .stSlider label, [data-testid="stSidebar"] h3 { color: var(--text); }
+
+/* Cards */
+.cl-card {
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  border: 1px solid var(--line); border-radius: 14px; padding: 1.1rem 1.25rem; height: 100%;
+}
+.cl-card h4 { margin: 0 0 .35rem 0; font-family: var(--sans); font-size: 1rem; font-weight: 700; color: var(--text); }
+.cl-card p { margin: 0; color: var(--muted); font-size: .93rem; line-height: 1.55; }
+.cl-muted { color: var(--muted); }
+.cl-note { border-left: 3px solid var(--gold); padding: .55rem .9rem; background: rgba(227,181,91,.07);
+  border-radius: 0 8px 8px 0; color: var(--muted); font-size: .9rem; }
+
+/* Hero */
+.cl-hero h1 { font-size: 3.1rem; line-height: 1.08; margin: 0 0 .9rem 0; }
+.cl-hero p.lead { color: var(--muted); font-size: 1.1rem; line-height: 1.6; max-width: 34rem; margin-bottom: 1.4rem; }
+
+/* Page header */
+.cl-page-title { margin-bottom: 1.2rem; }
+.cl-page-title h1 { font-size: 2.2rem; margin: 0; }
+.cl-page-title p { color: var(--muted); margin: .3rem 0 0 0; }
+
+/* Metrics */
+[data-testid="stMetric"] {
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  border: 1px solid var(--line); border-radius: 12px; padding: .85rem 1rem;
+}
+[data-testid="stMetricLabel"] p { color: var(--muted); font-size: .85rem; }
+[data-testid="stMetricValue"] { font-family: var(--serif); font-weight: 600; }
+
+/* Forms and inputs */
+[data-testid="stForm"] { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 1.2rem 1.3rem; }
+.stButton > button, .stDownloadButton > button, [data-testid="stFormSubmitButton"] > button {
+  border-radius: 10px; font-weight: 700; border: 1px solid var(--line); transition: border-color .15s, transform .05s;
+}
+.stButton > button:hover, .stDownloadButton > button:hover, [data-testid="stFormSubmitButton"] > button:hover { border-color: var(--gold); }
+.stButton > button:focus-visible, .stDownloadButton > button:focus-visible { outline: 2px solid var(--ice); outline-offset: 2px; }
+.stButton > button[kind="primary"], [data-testid="stFormSubmitButton"] > button[kind="primaryFormSubmit"] {
+  background: var(--gold); color: #1A1405; border-color: var(--gold);
+}
+.stButton > button[kind="primary"]:hover, [data-testid="stFormSubmitButton"] > button[kind="primaryFormSubmit"]:hover { filter: brightness(1.06); }
+
+/* Tabs and tables */
+button[data-baseweb="tab"] { font-weight: 600; }
+[data-testid="stDataFrame"] { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+[data-testid="stExpander"] { border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+
+/* Risk badge */
+.cl-badge { display: inline-block; padding: .35rem .9rem; border-radius: 999px; font-weight: 700; font-size: 1rem;
+  border: 1px solid currentColor; }
+.cl-badge.low { color: var(--low); background: rgba(79,209,165,.10); }
+.cl-badge.moderate { color: var(--moderate); background: rgba(227,181,91,.10); }
+.cl-badge.high { color: var(--high); background: rgba(255,107,107,.10); }
+
+/* Factor bars (landing page example) */
+.cl-factor { display: grid; grid-template-columns: 1fr auto; gap: .15rem .8rem; margin: .55rem 0; font-size: .92rem; }
+.cl-factor .name { color: var(--text); font-weight: 600; }
+.cl-factor .val { color: var(--muted); text-align: right; }
+.cl-factor .bar { grid-column: 1 / -1; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.cl-factor .bar > span { display: block; height: 100%; border-radius: 3px; }
+.cl-factor .bar > span.up { background: var(--high); }
+.cl-factor .bar > span.down { background: var(--low); }
+
+/* Empty state */
+.cl-empty { text-align: center; padding: 2.2rem 1.2rem; border: 1px dashed var(--line); border-radius: 14px; background: rgba(18,27,46,.6); }
+.cl-empty h4 { margin: 0 0 .4rem 0; font-size: 1.1rem; }
+.cl-empty p { color: var(--muted); margin: 0; }
+
+/* Footer */
+.cl-footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 3rem; padding: 1.2rem 0 .6rem 0; border-top: 1px solid var(--line); }
+
+@media (max-width: 760px) { .cl-hero h1 { font-size: 2.2rem; } .block-container { padding-left: 1rem; padding-right: 1rem; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

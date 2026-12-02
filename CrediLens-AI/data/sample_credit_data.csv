@@ -1,0 +1,1501 @@
+age,employment_status,employment_years,annual_income,loan_amount,loan_term_months,credit_history,monthly_obligations,num_existing_loans,savings_level,default
+38,Self-employed,3.0,993000.0,136000.0,36,Fair,21800.0,5,Moderate,0
+41,Salaried,6.2,667000.0,306000.0,120,Fair,9000.0,1,Moderate,0
+35,Salaried,5.3,659000.0,259000.0,36,Excellent,6900.0,1,Minimal,0
+28,Unemployed,0.1,100000.0,126000.0,60,Poor,200.0,1,Minimal,1
+33,Salaried,3.0,932000.0,148000.0,24,Good,0.0,0,Moderate,0
+27,Self-employed,1.1,828000.0,522000.0,36,Fair,7700.0,2,Low,1
+39,Salaried,1.9,346000.0,399000.0,60,Good,1000.0,1,Minimal,1
+53,Salaried,3.0,712000.0,92000.0,84,Poor,5200.0,1,Minimal,1
+33,Salaried,15.0,638000.0,467000.0,12,Excellent,0.0,0,Low,0
+31,Salaried,3.7,481000.0,78000.0,60,No history,5200.0,3,Minimal,0
+43,Salaried,5.2,377000.0,252000.0,120,Fair,0.0,0,High,0
+42,Salaried,24.0,510000.0,642000.0,12,Good,0.0,0,Minimal,1
+39,Salaried,5.1,386000.0,182000.0,60,Good,3100.0,2,Low,0
+28,Salaried,4.1,828000.0,473000.0,12,Good,0.0,0,Low,1
+38,Salaried,0.7,760000.0,226000.0,48,Good,1800.0,1,Moderate,0
+46,Salaried,0.0,737000.0,422000.0,120,Poor,15300.0,2,Low,0
+23,Salaried,0.9,563000.0,564000.0,12,Good,0.0,0,Minimal,1
+33,Salaried,8.5,535000.0,224000.0,60,Good,5200.0,1,Moderate,0
+18,Salaried,0.0,1899000.0,818000.0,24,Good,15000.0,1,High,0
+24,Salaried,6.0,235000.0,144000.0,48,No history,0.0,0,Minimal,0
+18,Salaried,0.0,1192000.0,973000.0,36,No history,6800.0,1,Moderate,1
+35,Salaried,17.0,877000.0,140000.0,48,Good,5900.0,2,Moderate,0
+24,Salaried,3.1,661000.0,325000.0,60,No history,2000.0,2,Minimal,1
+41,Salaried,16.8,545000.0,163000.0,24,Fair,0.0,0,Low,0
+40,Salaried,3.2,565000.0,371000.0,36,Excellent,1400.0,1,,0
+36,Salaried,3.6,333000.0,313000.0,24,No history,0.0,0,Minimal,1
+18,Salaried,0.0,288000.0,167000.0,36,No history,3900.0,4,Minimal,1
+32,Salaried,14.0,662000.0,738000.0,12,Good,3200.0,1,High,0
+37,Salaried,19.0,296000.0,72000.0,12,Good,0.0,0,Minimal,0
+39,Salaried,5.5,1034000.0,372000.0,60,No history,11100.0,2,High,0
+21,Self-employed,,1201000.0,294000.0,60,Excellent,30300.0,2,High,0
+33,Salaried,15.0,107000.0,53000.0,12,Poor,1100.0,2,Minimal,1
+27,Salaried,7.7,283000.0,143000.0,48,Fair,1300.0,1,Minimal,0
+29,Salaried,11.0,796000.0,330000.0,48,Good,3700.0,2,High,0
+50,Salaried,1.1,702000.0,148000.0,36,Good,6100.0,1,Moderate,0
+29,Salaried,5.3,692000.0,311000.0,36,Good,7600.0,2,Low,0
+38,Salaried,16.5,908000.0,321000.0,24,Fair,0.0,0,High,0
+48,Salaried,4.5,974000.0,688000.0,48,Good,2300.0,1,High,0
+32,Salaried,12.8,1122000.0,443000.0,24,No history,0.0,0,Low,0
+37,Salaried,4.2,1724000.0,1766000.0,48,Fair,20600.0,3,High,0
+39,Self-employed,6.3,700000.0,386000.0,36,Good,1300.0,1,Low,0
+39,Salaried,11.9,1113000.0,153000.0,36,No history,7500.0,1,Moderate,0
+25,Salaried,7.0,271000.0,114000.0,60,Excellent,0.0,0,Minimal,0
+39,Salaried,3.5,595000.0,109000.0,24,No history,3700.0,3,Moderate,0
+53,Salaried,3.2,326000.0,293000.0,36,Good,0.0,0,Minimal,0
+21,Salaried,3.0,1371000.0,1681000.0,36,Excellent,36000.0,3,Moderate,0
+47,Unemployed,2.0,570000.0,265000.0,36,Fair,1500.0,3,Low,0
+39,Unemployed,0.3,209000.0,133000.0,60,Good,3900.0,3,Low,0
+31,Unemployed,0.2,100000.0,20000.0,24,Good,1000.0,1,Low,0
+60,Self-employed,5.0,641000.0,68000.0,84,Good,6800.0,1,Minimal,0
+46,Self-employed,8.5,717000.0,234000.0,120,No history,4800.0,1,Moderate,0
+25,Salaried,7.0,739000.0,295000.0,24,Fair,1700.0,1,Low,0
+39,Salaried,15.1,1297000.0,224000.0,36,Good,4600.0,1,Moderate,0
+44,Salaried,10.6,1157000.0,581000.0,36,Fair,2300.0,1,High,0
+36,Salaried,0.1,144000.0,84000.0,36,Fair,400.0,1,Low,0
+46,Salaried,0.0,1313000.0,952000.0,24,Excellent,0.0,0,High,0
+37,Salaried,5.8,499000.0,661000.0,48,Good,9000.0,2,Minimal,1
+45,Salaried,4.2,475000.0,385000.0,60,Excellent,0.0,0,Low,0
+54,Salaried,15.2,1555000.0,576000.0,24,Excellent,0.0,0,High,0
+31,Self-employed,1.5,570000.0,289000.0,60,Good,5600.0,1,Moderate,0
+40,Salaried,3.5,302000.0,213000.0,60,Excellent,0.0,0,Minimal,1
+33,Salaried,7.2,320000.0,76000.0,48,Good,4300.0,1,Minimal,0
+39,Salaried,19.4,764000.0,874000.0,84,Good,0.0,0,Moderate,0
+25,Salaried,5.5,1077000.0,928000.0,48,Fair,0.0,0,High,0
+32,Self-employed,14.0,1693000.0,689000.0,60,Good,3400.0,1,Low,1
+36,Salaried,0.7,568000.0,176000.0,120,Excellent,700.0,2,Moderate,0
+48,Salaried,8.9,522000.0,3102000.0,84,No history,2900.0,1,Low,1
+51,Retired,25.7,908000.0,751000.0,48,Fair,8500.0,3,Moderate,0
+23,Self-employed,3.0,521000.0,461000.0,36,No history,0.0,0,Minimal,1
+29,Salaried,5.9,1464000.0,2292000.0,48,Fair,17200.0,1,High,0
+45,Salaried,8.0,762000.0,693000.0,60,Fair,15600.0,2,High,1
+18,Salaried,0.0,706000.0,384000.0,60,Good,4600.0,2,Low,0
+33,Salaried,3.6,564000.0,426000.0,36,Fair,1500.0,2,Minimal,1
+37,Salaried,19.0,868000.0,224000.0,60,Good,1300.0,1,Moderate,0
+52,Salaried,6.9,513000.0,391000.0,36,Good,10000.0,2,Low,0
+46,Salaried,0.5,429000.0,73000.0,24,Good,5400.0,2,Minimal,0
+34,Salaried,4.0,599000.0,376000.0,120,Poor,0.0,0,Minimal,1
+34,Salaried,16.0,503000.0,345000.0,84,Good,0.0,0,Low,0
+35,Salaried,12.5,824000.0,138000.0,36,Poor,3400.0,1,Moderate,0
+55,Salaried,1.0,656000.0,1115000.0,48,No history,800.0,1,Minimal,1
+33,Salaried,14.4,614000.0,135000.0,12,No history,0.0,0,Low,0
+35,Self-employed,3.1,601000.0,572000.0,120,Good,2700.0,1,Moderate,0
+42,Salaried,7.2,586000.0,196000.0,36,Fair,600.0,3,Minimal,0
+37,Salaried,2.2,1649000.0,963000.0,48,Fair,0.0,0,Low,0
+36,Salaried,2.6,633000.0,194000.0,24,Excellent,4600.0,2,Low,0
+26,Salaried,8.0,483000.0,1205000.0,24,Fair,2100.0,1,,1
+38,Salaried,13.5,598000.0,565000.0,48,Poor,0.0,0,Low,0
+33,Self-employed,15.0,1078000.0,1710000.0,48,Good,4800.0,1,High,1
+51,Self-employed,4.7,610000.0,489000.0,120,Good,5200.0,2,Low,0
+45,Salaried,0.4,573000.0,434000.0,60,Fair,0.0,0,Low,1
+38,Salaried,0.4,541000.0,285000.0,48,No history,0.0,0,Minimal,0
+45,Self-employed,2.6,731000.0,297000.0,48,Good,0.0,0,High,0
+34,Self-employed,3.1,832000.0,595000.0,24,Poor,1800.0,1,Minimal,1
+50,Salaried,4.7,828000.0,440000.0,36,Excellent,6000.0,1,Low,0
+38,Self-employed,4.0,275000.0,119000.0,48,Fair,0.0,0,Minimal,0
+44,Salaried,9.7,378000.0,72000.0,24,Good,2200.0,1,Low,0
+24,Salaried,6.0,155000.0,60000.0,36,No history,900.0,1,Minimal,0
+42,Salaried,1.7,979000.0,700000.0,24,Good,11600.0,2,Low,1
+19,Salaried,1.0,1151000.0,402000.0,12,Excellent,18500.0,4,Low,0
+18,Salaried,0.0,1267000.0,764000.0,36,No history,5900.0,1,High,1
+35,Self-employed,2.5,722000.0,314000.0,36,Fair,8600.0,1,Moderate,1
+28,Self-employed,1.9,1247000.0,300000.0,48,Fair,35400.0,3,Moderate,0
+40,Self-employed,5.1,670000.0,176000.0,36,Good,3800.0,1,Low,0
+63,Salaried,12.6,653000.0,191000.0,12,Fair,3200.0,1,Moderate,0
+29,Self-employed,8.2,302000.0,119000.0,84,Excellent,0.0,0,Minimal,0
+31,Salaried,1.5,409000.0,165000.0,12,Good,0.0,0,Low,1
+40,Salaried,1.4,454000.0,458000.0,12,Poor,5900.0,1,Low,1
+43,Salaried,7.0,1098000.0,255000.0,12,Excellent,16700.0,3,Moderate,0
+36,Salaried,9.4,1687000.0,207000.0,60,Good,22700.0,1,High,0
+36,Salaried,2.0,488000.0,369000.0,36,Good,4500.0,2,Low,1
+46,Salaried,0.3,763000.0,270000.0,120,Good,0.0,0,Low,0
+44,Salaried,0.3,723000.0,320000.0,36,Good,9000.0,2,Moderate,0
+27,Salaried,4.4,423000.0,1110000.0,36,Good,0.0,0,Minimal,1
+37,Self-employed,1.6,257000.0,327000.0,60,Fair,1800.0,1,Minimal,0
+38,Salaried,4.0,426000.0,303000.0,120,Excellent,0.0,0,Moderate,0
+26,Self-employed,1.1,299000.0,270000.0,84,Poor,1300.0,1,Minimal,0
+41,Salaried,7.0,557000.0,290000.0,36,Good,0.0,0,Low,0
+29,Self-employed,4.3,627000.0,571000.0,60,Excellent,9400.0,2,High,0
+49,Self-employed,0.8,593000.0,190000.0,12,Fair,0.0,0,Minimal,0
+40,Self-employed,3.1,611000.0,183000.0,48,,0.0,0,Low,0
+39,Salaried,3.3,834000.0,294000.0,48,Good,0.0,0,High,0
+31,Unemployed,1.6,100000.0,138000.0,24,Fair,0.0,0,Minimal,1
+37,Salaried,5.3,1062000.0,1442000.0,48,Excellent,12000.0,1,Moderate,0
+18,Salaried,0.0,247000.0,79000.0,36,No history,800.0,1,Minimal,0
+26,Salaried,3.8,665000.0,694000.0,60,Good,23400.0,3,Low,0
+42,Salaried,0.4,769000.0,333000.0,12,Fair,3100.0,2,Low,1
+18,Salaried,0.0,401000.0,395000.0,48,No history,2700.0,2,Low,1
+47,Salaried,4.1,268000.0,104000.0,120,No history,1700.0,1,Minimal,0
+19,Salaried,1.0,887000.0,808000.0,48,No history,0.0,0,High,1
+46,Salaried,2.4,438000.0,196000.0,120,Fair,4200.0,1,Low,0
+29,Salaried,6.3,1010000.0,402000.0,120,Good,0.0,0,High,0
+47,Salaried,29.0,1132000.0,538000.0,60,Good,0.0,0,Moderate,0
+39,Salaried,0.7,621000.0,333000.0,60,Fair,6100.0,2,High,0
+21,Salaried,3.0,637000.0,209000.0,60,No history,5600.0,2,Low,0
+52,Salaried,0.8,1072000.0,208000.0,36,Fair,0.0,0,High,0
+54,Salaried,3.6,788000.0,1177000.0,60,No history,1600.0,1,Moderate,1
+37,Unemployed,0.1,100000.0,37000.0,60,Excellent,0.0,0,Low,0
+35,Salaried,4.9,711000.0,102000.0,84,Good,13100.0,2,Low,0
+36,Salaried,0.4,841000.0,89000.0,12,No history,2300.0,1,Low,0
+27,Salaried,8.5,750000.0,56000.0,12,Poor,10300.0,1,Moderate,0
+50,Salaried,1.0,693000.0,222000.0,36,Excellent,4000.0,3,Minimal,0
+32,Student,0.6,115000.0,138000.0,60,Excellent,600.0,1,Low,0
+37,Salaried,12.2,650000.0,106000.0,36,Fair,2300.0,1,Low,0
+29,Salaried,6.4,394000.0,154000.0,36,Poor,0.0,0,Low,0
+31,Salaried,5.5,298000.0,42000.0,12,No history,1900.0,1,Low,1
+24,Salaried,6.0,1215000.0,1227000.0,48,Excellent,4600.0,1,High,0
+52,Salaried,5.8,462000.0,285000.0,120,Good,0.0,0,Minimal,1
+36,Self-employed,2.5,752000.0,451000.0,48,Good,0.0,0,Minimal,0
+49,Salaried,1.8,277000.0,330000.0,24,Poor,0.0,0,Minimal,1
+38,Self-employed,2.1,723000.0,1050000.0,48,Good,7800.0,3,Low,1
+30,Self-employed,12.0,462000.0,445000.0,36,Excellent,10600.0,2,Minimal,0
+34,Salaried,5.5,3315000.0,1091000.0,36,Excellent,109100.0,3,Moderate,1
+32,Salaried,1.4,359000.0,72000.0,12,Good,0.0,0,Low,0
+38,Salaried,8.3,395000.0,95000.0,60,Excellent,5700.0,1,Minimal,0
+34,Self-employed,16.0,1262000.0,190000.0,12,Good,9900.0,2,Low,0
+35,Salaried,6.1,1223000.0,1980000.0,84,Fair,0.0,0,High,1
+23,Salaried,5.0,205000.0,87000.0,12,Good,3600.0,5,Moderate,1
+29,Salaried,3.7,737000.0,389000.0,60,Fair,0.0,0,Low,0
+56,Salaried,6.2,1062000.0,587000.0,36,Excellent,12900.0,2,Moderate,0
+31,Salaried,4.0,329000.0,615000.0,36,Fair,1500.0,1,Minimal,1
+26,Salaried,3.1,927000.0,308000.0,36,Excellent,0.0,0,High,0
+42,Unemployed,0.4,116000.0,124000.0,24,Good,1500.0,2,Minimal,1
+53,Salaried,5.1,376000.0,223000.0,24,Excellent,4800.0,2,Minimal,0
+22,Salaried,4.0,531000.0,233000.0,60,No history,3700.0,2,Moderate,0
+36,Salaried,2.6,493000.0,66000.0,84,Poor,1500.0,2,Low,1
+31,Self-employed,4.6,317000.0,284000.0,24,Poor,0.0,0,Low,1
+19,Salaried,0.4,2110000.0,622000.0,24,No history,0.0,0,High,0
+46,Salaried,28.0,578000.0,206000.0,120,Fair,4100.0,1,Minimal,0
+38,Salaried,4.8,431000.0,243000.0,60,Good,3100.0,1,Minimal,0
+39,Self-employed,0.9,1044000.0,540000.0,84,Poor,4000.0,1,Low,1
+30,Salaried,12.0,665000.0,684000.0,36,Excellent,0.0,0,Minimal,0
+43,Salaried,8.2,1386000.0,430000.0,60,Excellent,31300.0,2,High,0
+32,Salaried,3.8,554000.0,300000.0,60,Poor,0.0,0,Low,0
+36,Self-employed,2.7,808000.0,472000.0,60,Fair,2500.0,1,High,0
+26,Salaried,8.0,702000.0,347000.0,36,Good,9000.0,2,High,0
+25,Salaried,2.6,694000.0,531000.0,36,Good,4000.0,1,Moderate,0
+53,Salaried,7.0,590000.0,242000.0,36,No history,800.0,2,Low,0
+32,Self-employed,4.6,641000.0,697000.0,24,Good,1700.0,1,Moderate,0
+41,Salaried,10.2,1701000.0,514000.0,12,Good,4800.0,1,High,0
+38,Salaried,5.6,450000.0,83000.0,36,No history,7800.0,2,Minimal,1
+33,Salaried,1.7,466000.0,220000.0,84,Fair,4200.0,2,Low,0
+32,Salaried,5.5,540000.0,578000.0,36,Poor,2700.0,1,Minimal,1
+45,Salaried,9.4,923000.0,317000.0,48,No history,2400.0,1,Moderate,0
+35,Salaried,1.8,783000.0,250000.0,60,No history,5200.0,1,Low,0
+36,Salaried,1.2,1042000.0,401000.0,24,Good,800.0,3,Moderate,0
+38,Salaried,19.7,356000.0,193000.0,36,Good,3500.0,1,Minimal,0
+51,Salaried,4.3,742000.0,320000.0,36,Fair,0.0,0,Moderate,0
+45,Salaried,8.4,608000.0,364000.0,60,Good,0.0,0,Low,0
+42,Salaried,7.9,570000.0,88000.0,84,Good,5100.0,2,Minimal,0
+32,Salaried,11.0,750000.0,993000.0,12,Fair,6900.0,2,High,0
+23,Salaried,5.0,222000.0,159000.0,48,No history,0.0,0,Low,0
+48,Salaried,4.5,749000.0,205000.0,12,Fair,17800.0,3,High,1
+49,Salaried,6.0,709000.0,862000.0,36,Good,24300.0,4,High,1
+36,Salaried,1.0,286000.0,188000.0,36,Good,1200.0,1,Minimal,0
+44,Salaried,0.1,587000.0,763000.0,36,Poor,15800.0,2,Minimal,1
+47,Salaried,1.0,1453000.0,321000.0,36,Fair,4700.0,1,Moderate,0
+47,Salaried,0.4,502000.0,740000.0,36,Good,0.0,0,Minimal,1
+48,Salaried,1.9,870000.0,436000.0,36,Poor,4400.0,2,Moderate,0
+33,Self-employed,5.4,605000.0,74000.0,24,Excellent,3300.0,1,Minimal,0
+55,Unemployed,0.2,100000.0,80000.0,36,Excellent,0.0,0,Minimal,0
+24,Salaried,,395000.0,157000.0,24,Good,100.0,1,Low,0
+47,Salaried,1.2,504000.0,124000.0,36,Poor,0.0,0,Minimal,0
+43,Salaried,0.2,1258000.0,529000.0,60,Good,22300.0,2,Moderate,0
+48,Salaried,13.8,1097000.0,145000.0,12,Fair,0.0,0,Moderate,0
+59,Salaried,1.5,427000.0,307000.0,120,No history,2300.0,1,Low,1
+54,Unemployed,0.0,266000.0,112000.0,24,No history,0.0,0,Minimal,0
+25,Salaried,7.0,617000.0,250000.0,60,Poor,0.0,0,High,0
+19,Salaried,1.0,428000.0,536000.0,36,Good,0.0,0,Minimal,0
+47,Self-employed,8.2,888000.0,442000.0,12,Fair,0.0,0,Low,0
+27,Self-employed,6.0,419000.0,131000.0,60,Excellent,3100.0,2,Minimal,0
+38,Salaried,5.0,276000.0,71000.0,48,Excellent,1200.0,1,Minimal,0
+47,Salaried,3.1,1290000.0,601000.0,24,Good,4500.0,1,High,0
+20,Salaried,2.0,233000.0,231000.0,36,No history,6200.0,2,Minimal,1
+18,Self-employed,0.0,872000.0,287000.0,84,Good,5500.0,1,Moderate,0
+41,Salaried,1.0,272000.0,66000.0,60,Excellent,400.0,3,Low,0
+38,Salaried,3.6,630000.0,567000.0,24,No history,2700.0,2,Minimal,1
+35,Salaried,17.0,649000.0,328000.0,24,Good,10400.0,2,Low,0
+38,Salaried,9.5,533000.0,254000.0,48,Excellent,4400.0,1,Low,0
+29,Student,1.0,100000.0,196000.0,24,Fair,100.0,1,Minimal,1
+21,Unemployed,0.7,147000.0,32000.0,24,Fair,300.0,1,Minimal,0
+36,Salaried,6.8,647000.0,359000.0,60,Fair,0.0,0,Low,0
+27,Salaried,2.0,387000.0,57000.0,60,No history,1900.0,1,Low,0
+20,Salaried,0.4,598000.0,238000.0,12,Good,9600.0,2,Low,1
+44,Salaried,16.7,1239000.0,892000.0,36,Excellent,22400.0,2,Moderate,0
+37,Salaried,,441000.0,455000.0,36,Good,1200.0,1,Minimal,0
+42,Salaried,3.1,733000.0,152000.0,60,Good,11000.0,2,Low,0
+27,Unemployed,0.6,100000.0,85000.0,36,Good,1300.0,2,Minimal,1
+31,Salaried,5.1,800000.0,656000.0,24,Good,11300.0,1,Moderate,0
+27,Salaried,1.4,888000.0,397000.0,84,Fair,0.0,0,High,0
+28,Salaried,0.0,2382000.0,6000000.0,24,Good,0.0,0,,1
+40,Salaried,4.8,1061000.0,515000.0,48,Excellent,23200.0,2,Low,0
+29,Salaried,8.0,846000.0,228000.0,36,Excellent,0.0,0,Moderate,0
+42,Salaried,8.3,1441000.0,930000.0,48,Excellent,7900.0,3,High,0
+42,Salaried,2.8,371000.0,52000.0,24,Fair,1700.0,1,Minimal,1
+60,Self-employed,18.0,1373000.0,1894000.0,84,Good,1800.0,1,High,0
+23,Salaried,5.0,484000.0,455000.0,36,Fair,2100.0,1,Minimal,1
+48,Salaried,16.1,514000.0,191000.0,60,Good,0.0,0,Low,0
+37,Salaried,1.4,1138000.0,833000.0,60,Fair,2900.0,2,Low,0
+38,Salaried,4.4,734000.0,510000.0,36,No history,0.0,0,Minimal,1
+22,Salaried,1.2,1287000.0,2280000.0,48,Fair,0.0,0,Moderate,0
+33,Salaried,2.4,289000.0,93000.0,24,Good,6000.0,3,Minimal,0
+46,Self-employed,6.7,805000.0,165000.0,48,Fair,8400.0,1,Low,0
+37,Salaried,2.4,477000.0,59000.0,48,Good,2200.0,1,Minimal,1
+39,Salaried,17.4,628000.0,250000.0,84,Fair,2000.0,1,Moderate,0
+35,Unemployed,0.8,100000.0,20000.0,36,Fair,900.0,1,Low,1
+51,Salaried,10.7,1141000.0,493000.0,24,Excellent,0.0,0,Low,0
+38,Salaried,3.4,719000.0,459000.0,36,Good,0.0,0,Moderate,0
+18,Salaried,0.0,363000.0,131000.0,60,No history,0.0,0,Minimal,0
+30,Self-employed,12.0,352000.0,91000.0,12,Good,0.0,0,Minimal,0
+18,Salaried,0.0,387000.0,417000.0,12,Poor,8000.0,3,Low,1
+18,Salaried,0.0,1323000.0,562000.0,120,Fair,19100.0,2,High,0
+32,Salaried,2.5,603000.0,342000.0,48,Good,4100.0,3,Low,1
+53,Salaried,4.7,543000.0,498000.0,60,Good,5900.0,3,Minimal,0
+39,Salaried,5.0,852000.0,173000.0,36,Excellent,0.0,0,High,0
+25,Salaried,6.8,668000.0,175000.0,24,Good,1900.0,1,High,0
+28,Salaried,7.1,755000.0,1950000.0,48,Poor,16700.0,2,Minimal,1
+50,Salaried,2.0,948000.0,414000.0,24,Good,0.0,0,High,0
+40,Unemployed,1.7,189000.0,46000.0,36,Good,1400.0,1,Minimal,0
+39,Salaried,12.6,1127000.0,461000.0,24,No history,7900.0,1,Low,0
+37,Salaried,8.7,355000.0,117000.0,84,Good,3600.0,3,Moderate,1
+38,Unemployed,1.0,163000.0,35000.0,36,Poor,2200.0,3,Minimal,1
+47,Salaried,7.6,553000.0,204000.0,60,Good,2600.0,1,High,0
+44,Salaried,1.1,667000.0,319000.0,24,Good,17400.0,3,Minimal,1
+40,Salaried,5.7,644000.0,310000.0,48,Good,6200.0,1,Low,1
+27,Salaried,4.7,463000.0,322000.0,36,Good,0.0,0,Minimal,1
+44,Salaried,14.2,589000.0,90000.0,24,Good,1800.0,2,Low,1
+30,Salaried,0.1,1041000.0,186000.0,36,Good,15500.0,3,Minimal,0
+50,Salaried,8.9,504000.0,415000.0,12,Good,0.0,0,Minimal,1
+24,Self-employed,5.0,351000.0,127000.0,48,No history,1800.0,1,Low,0
+36,Salaried,0.9,868000.0,950000.0,48,Excellent,16200.0,2,Moderate,1
+38,Self-employed,14.4,1268000.0,754000.0,84,Good,0.0,0,High,0
+23,Salaried,5.0,567000.0,107000.0,12,Poor,700.0,1,Low,0
+57,Salaried,14.4,766000.0,532000.0,36,Fair,800.0,1,Moderate,0
+54,Salaried,7.9,429000.0,106000.0,120,Excellent,0.0,0,Minimal,0
+33,Salaried,15.0,644000.0,372000.0,36,Good,3400.0,1,Minimal,0
+46,Salaried,5.0,1193000.0,1317000.0,12,Fair,0.0,0,High,1
+42,Salaried,5.3,1015000.0,2024000.0,60,Fair,6600.0,1,Moderate,0
+18,Student,0.0,136000.0,63000.0,12,Excellent,2000.0,2,Minimal,1
+41,Salaried,10.2,595000.0,460000.0,60,Good,0.0,0,Minimal,0
+37,Self-employed,11.5,304000.0,180000.0,48,Good,0.0,0,Low,0
+39,Salaried,4.1,773000.0,637000.0,84,Fair,200.0,2,Minimal,1
+26,Salaried,8.0,866000.0,76000.0,36,Fair,27200.0,3,Low,1
+35,Salaried,17.0,1294000.0,484000.0,48,Fair,11900.0,2,High,0
+36,Unemployed,2.7,477000.0,281000.0,24,Poor,4800.0,1,Low,1
+51,Salaried,6.9,821000.0,545000.0,120,Poor,0.0,0,Moderate,1
+42,Salaried,6.8,1121000.0,329000.0,24,Good,0.0,0,Low,0
+38,Unemployed,1.3,100000.0,84000.0,60,Poor,900.0,1,Low,0
+55,Salaried,5.5,1266000.0,1285000.0,60,,0.0,0,Moderate,0
+32,Salaried,2.2,1023000.0,520000.0,36,Excellent,13200.0,2,Low,0
+34,Salaried,4.0,1360000.0,567000.0,36,Poor,5800.0,1,High,0
+18,Self-employed,0.0,948000.0,362000.0,12,No history,3300.0,2,Moderate,1
+55,Retired,32.1,480000.0,256000.0,60,Excellent,0.0,0,Minimal,0
+49,Salaried,15.6,1608000.0,1717000.0,24,Fair,0.0,0,Minimal,0
+48,Unemployed,0.3,110000.0,145000.0,84,Excellent,300.0,1,Minimal,0
+45,Self-employed,0.4,936000.0,332000.0,84,No history,5500.0,1,Low,0
+39,Unemployed,0.6,283000.0,74000.0,24,Good,1100.0,1,Minimal,0
+40,Salaried,3.8,428000.0,122000.0,36,Good,2000.0,2,Minimal,0
+35,Salaried,2.5,347000.0,325000.0,60,No history,0.0,0,Minimal,0
+36,Salaried,7.1,850000.0,478000.0,60,Good,0.0,0,Moderate,0
+39,Salaried,0.5,676000.0,401000.0,12,Fair,12500.0,3,Low,1
+55,Salaried,9.3,954000.0,639000.0,60,Excellent,0.0,0,Low,0
+44,Self-employed,22.1,1121000.0,699000.0,60,Excellent,0.0,0,High,0
+37,Self-employed,3.2,452000.0,202000.0,48,Good,0.0,0,Low,1
+32,Salaried,7.0,808000.0,196000.0,84,Poor,0.0,0,Low,0
+31,Unemployed,1.0,292000.0,94000.0,120,Good,3400.0,2,Minimal,0
+56,Salaried,2.7,535000.0,282000.0,24,Excellent,1800.0,1,Minimal,0
+44,Salaried,16.4,630000.0,397000.0,120,Good,900.0,1,Minimal,0
+39,Salaried,2.3,352000.0,133000.0,84,Good,2700.0,1,Minimal,0
+34,Salaried,1.3,991000.0,365000.0,48,Excellent,7400.0,2,Low,0
+26,Self-employed,4.9,1981000.0,2395000.0,24,Excellent,0.0,0,High,0
+37,Salaried,9.9,333000.0,118000.0,120,Good,2300.0,1,Minimal,0
+48,Salaried,1.0,960000.0,540000.0,60,Poor,12200.0,2,High,1
+34,Salaried,4.4,1070000.0,420000.0,36,Good,0.0,0,High,0
+36,Salaried,9.0,510000.0,140000.0,36,Excellent,3700.0,1,Moderate,0
+36,Salaried,0.4,520000.0,92000.0,120,Good,900.0,1,High,0
+39,Salaried,9.1,394000.0,134000.0,24,Fair,0.0,0,Minimal,0
+20,Salaried,2.0,424000.0,119000.0,60,Fair,3200.0,1,Moderate,0
+35,Salaried,5.7,731000.0,624000.0,36,Fair,0.0,0,Low,0
+29,Salaried,11.0,996000.0,225000.0,60,Fair,5600.0,1,Moderate,0
+48,Self-employed,7.5,760000.0,280000.0,60,Excellent,5600.0,2,Moderate,0
+30,Self-employed,0.3,1054000.0,791000.0,12,Fair,900.0,1,Moderate,0
+44,Salaried,12.4,794000.0,357000.0,24,Fair,1300.0,1,Moderate,1
+55,Salaried,9.6,371000.0,250000.0,24,Good,0.0,0,Minimal,0
+35,Self-employed,1.8,1474000.0,1247000.0,36,Excellent,0.0,0,High,0
+31,Salaried,2.8,1229000.0,198000.0,24,Good,4100.0,1,Minimal,0
+40,Salaried,13.1,490000.0,181000.0,84,Fair,3000.0,2,Minimal,0
+38,Unemployed,0.1,410000.0,105000.0,60,Poor,700.0,1,Minimal,1
+27,Unemployed,5.3,215000.0,256000.0,48,Excellent,0.0,0,Minimal,1
+43,Salaried,2.2,696000.0,312000.0,24,Poor,12900.0,4,Low,0
+60,Unemployed,5.7,468000.0,316000.0,24,Good,8200.0,3,Low,1
+35,Salaried,8.1,180000.0,270000.0,48,Fair,1800.0,2,Moderate,1
+36,Salaried,0.9,271000.0,104000.0,84,Poor,0.0,0,Minimal,0
+27,Salaried,4.3,969000.0,494000.0,84,Excellent,9900.0,3,Low,0
+42,Salaried,4.5,581000.0,370000.0,84,Fair,2900.0,1,Low,0
+24,Self-employed,3.6,416000.0,169000.0,36,No history,3300.0,1,Moderate,0
+26,Salaried,6.0,1511000.0,1688000.0,60,Good,10000.0,1,High,0
+52,Salaried,11.7,922000.0,770000.0,36,Good,1700.0,1,Moderate,1
+28,Salaried,8.5,348000.0,328000.0,48,Fair,10900.0,5,Minimal,1
+50,Retired,14.5,255000.0,128000.0,48,Fair,0.0,0,Minimal,0
+55,Self-employed,0.0,1050000.0,406000.0,36,Good,0.0,0,High,0
+41,Salaried,5.5,1748000.0,670000.0,24,Good,2100.0,1,High,0
+44,Salaried,1.4,220000.0,84000.0,36,Fair,2300.0,2,Minimal,0
+59,Retired,30.1,437000.0,71000.0,24,Poor,2300.0,1,Moderate,0
+36,Salaried,2.6,532000.0,328000.0,84,No history,2200.0,1,Moderate,1
+31,Salaried,0.1,250000.0,208000.0,36,No history,2100.0,2,Minimal,0
+23,Salaried,3.3,602000.0,290000.0,12,Excellent,5400.0,1,Minimal,0
+38,Salaried,4.6,282000.0,98000.0,48,No history,4300.0,3,Minimal,1
+54,Salaried,10.9,530000.0,263000.0,120,Poor,0.0,0,Minimal,0
+49,Salaried,4.4,1584000.0,892000.0,48,No history,34200.0,4,Low,0
+28,Salaried,1.5,852000.0,513000.0,36,Poor,23100.0,4,Moderate,1
+29,Salaried,8.2,1049000.0,1672000.0,84,No history,1700.0,2,,1
+32,Self-employed,7.6,994000.0,274000.0,48,No history,9200.0,2,Moderate,1
+41,Salaried,1.6,784000.0,484000.0,48,Excellent,12000.0,2,Low,0
+36,Salaried,3.1,1108000.0,848000.0,36,Excellent,13800.0,2,Low,0
+40,Salaried,7.3,366000.0,187000.0,60,Fair,3500.0,2,Minimal,1
+41,Salaried,10.3,581000.0,241000.0,48,No history,7600.0,1,Minimal,0
+35,Self-employed,0.5,1065000.0,262000.0,48,Good,0.0,0,High,0
+38,Salaried,0.5,434000.0,142000.0,36,Good,200.0,1,Minimal,0
+40,Self-employed,18.7,630000.0,487000.0,60,Poor,0.0,0,Moderate,0
+37,Salaried,7.1,1308000.0,1655000.0,84,Fair,7100.0,1,Moderate,1
+44,Salaried,5.0,1529000.0,480000.0,12,Poor,0.0,0,Moderate,1
+59,Salaried,2.2,472000.0,312000.0,12,Fair,7400.0,4,Minimal,1
+45,Salaried,0.9,417000.0,285000.0,12,Good,1200.0,1,Moderate,0
+39,Salaried,21.0,1050000.0,990000.0,84,Good,6200.0,1,Moderate,0
+19,Self-employed,0.6,782000.0,445000.0,48,Poor,3800.0,1,High,0
+42,Salaried,9.8,490000.0,318000.0,36,Excellent,5300.0,2,Minimal,1
+18,Unemployed,0.0,221000.0,193000.0,120,No history,0.0,0,Minimal,0
+23,Salaried,3.0,888000.0,200000.0,120,Excellent,0.0,0,Low,0
+47,Salaried,2.0,683000.0,341000.0,36,Fair,0.0,0,Low,0
+46,Self-employed,4.7,3411000.0,516000.0,36,Good,0.0,0,High,0
+36,Salaried,12.3,1493000.0,197000.0,48,Poor,22200.0,2,Moderate,0
+19,Self-employed,1.0,1053000.0,296000.0,48,No history,0.0,0,High,0
+34,Salaried,4.5,1161000.0,204000.0,84,No history,28100.0,2,,0
+31,Salaried,2.4,3219000.0,2176000.0,84,Good,40700.0,4,High,0
+45,Salaried,1.9,1178000.0,1097000.0,36,No history,5700.0,1,Low,0
+63,Self-employed,8.1,495000.0,196000.0,84,Poor,0.0,0,Minimal,0
+40,Salaried,21.2,915000.0,404000.0,12,Good,0.0,0,Moderate,0
+29,Self-employed,0.0,701000.0,291000.0,24,Good,9900.0,1,Moderate,0
+25,Self-employed,5.4,524000.0,214000.0,36,Excellent,5700.0,3,Minimal,0
+37,Salaried,0.9,745000.0,394000.0,12,Fair,0.0,0,Low,1
+36,Salaried,6.9,785000.0,478000.0,36,Fair,5600.0,1,High,1
+25,Salaried,1.8,634000.0,226000.0,12,Good,11800.0,2,Low,0
+39,Salaried,0.3,496000.0,143000.0,60,Good,2200.0,2,Low,0
+25,Salaried,4.9,1051000.0,361000.0,48,Good,17000.0,1,Low,0
+50,Self-employed,2.1,292000.0,239000.0,24,Poor,2300.0,1,Minimal,1
+50,Salaried,12.2,1122000.0,412000.0,48,Good,0.0,0,High,0
+50,Salaried,1.4,655000.0,821000.0,36,Poor,0.0,0,Moderate,1
+33,Self-employed,15.0,899000.0,371000.0,60,Fair,0.0,0,Minimal,0
+44,Salaried,9.8,197000.0,234000.0,36,Good,,1,Minimal,1
+37,Self-employed,0.6,1674000.0,370000.0,24,No history,0.0,0,Moderate,0
+34,Salaried,3.9,263000.0,81000.0,60,Fair,0.0,0,Minimal,1
+34,Salaried,5.1,424000.0,280000.0,60,Good,2600.0,1,Moderate,1
+24,Salaried,1.8,924000.0,616000.0,60,Good,14000.0,4,High,0
+22,Salaried,3.1,478000.0,208000.0,12,No history,2900.0,2,Minimal,1
+47,Salaried,5.4,544000.0,1002000.0,12,Good,5600.0,1,Minimal,1
+36,Salaried,18.0,228000.0,116000.0,84,Excellent,1600.0,1,Minimal,0
+40,Salaried,5.5,536000.0,313000.0,120,Fair,0.0,0,Minimal,0
+49,Salaried,17.6,847000.0,282000.0,24,Good,2900.0,1,Moderate,0
+19,Salaried,1.0,935000.0,1337000.0,36,Fair,2200.0,1,Moderate,1
+29,Salaried,0.8,555000.0,470000.0,36,Fair,10000.0,3,Minimal,0
+40,Salaried,3.9,751000.0,476000.0,36,No history,5200.0,1,Moderate,1
+42,Salaried,6.1,863000.0,143000.0,12,Fair,0.0,0,Moderate,0
+34,Self-employed,16.0,545000.0,334000.0,24,Excellent,1800.0,1,Minimal,0
+49,Salaried,7.5,462000.0,164000.0,120,Excellent,3100.0,1,Low,0
+40,Salaried,8.5,2004000.0,1252000.0,36,Good,0.0,0,High,0
+25,Salaried,7.0,435000.0,382000.0,24,Fair,2900.0,1,Low,1
+28,Self-employed,1.8,1335000.0,395000.0,12,Good,9000.0,1,Moderate,0
+47,Self-employed,3.2,724000.0,403000.0,48,Fair,0.0,0,Moderate,0
+43,Salaried,1.7,1446000.0,1241000.0,84,No history,0.0,0,Moderate,0
+18,Self-employed,0.0,479000.0,257000.0,24,Excellent,1500.0,1,Low,0
+53,Salaried,19.1,1012000.0,394000.0,60,Fair,14700.0,2,Moderate,0
+45,Salaried,7.2,824000.0,199000.0,12,Good,0.0,0,Moderate,0
+53,Salaried,2.3,582000.0,181000.0,24,Good,0.0,0,Minimal,0
+34,Salaried,15.2,876000.0,184000.0,48,No history,17500.0,2,High,0
+35,Salaried,9.9,468000.0,431000.0,12,Excellent,0.0,0,Low,0
+26,Self-employed,8.0,699000.0,361000.0,36,Good,3300.0,2,Low,1
+66,Salaried,5.4,547000.0,119000.0,36,Good,3700.0,1,Low,0
+36,Self-employed,7.8,1098000.0,528000.0,12,Fair,0.0,0,Moderate,0
+55,Salaried,2.7,629000.0,131000.0,60,No history,0.0,0,Low,0
+31,Salaried,5.8,322000.0,20000.0,60,No history,0.0,0,Minimal,0
+40,Self-employed,0.8,557000.0,592000.0,60,No history,2000.0,1,Minimal,0
+20,Self-employed,1.5,651000.0,675000.0,48,Poor,2100.0,1,Minimal,1
+34,Salaried,0.5,398000.0,73000.0,36,Good,0.0,0,Minimal,0
+49,Salaried,0.0,1318000.0,398000.0,60,Good,0.0,0,Moderate,0
+24,Salaried,0.4,804000.0,444000.0,48,No history,35700.0,4,Low,1
+50,Salaried,6.4,1078000.0,405000.0,48,Fair,11000.0,7,Low,0
+42,Salaried,2.8,438000.0,121000.0,60,Fair,0.0,0,Low,1
+27,Salaried,4.2,541000.0,187000.0,36,Poor,12500.0,2,Moderate,0
+32,Salaried,1.8,1128000.0,465000.0,84,No history,11400.0,2,High,0
+33,Salaried,6.2,316000.0,106000.0,36,Fair,800.0,1,Low,0
+37,Salaried,11.4,874000.0,483000.0,36,Good,1000.0,2,Moderate,0
+32,Salaried,4.4,705000.0,292000.0,48,Excellent,5600.0,1,High,1
+29,Salaried,0.8,495000.0,145000.0,120,Good,5100.0,2,Moderate,0
+35,Salaried,7.4,726000.0,355000.0,60,Fair,5700.0,3,Low,1
+27,Salaried,6.8,385000.0,63000.0,12,Good,400.0,1,Minimal,0
+24,Salaried,1.4,737000.0,911000.0,24,No history,3900.0,1,Low,1
+37,Salaried,13.1,378000.0,59000.0,48,Excellent,9300.0,3,Minimal,0
+48,Self-employed,13.8,386000.0,176000.0,120,Excellent,0.0,0,Low,0
+21,Self-employed,1.3,1456000.0,875000.0,48,No history,4500.0,1,High,0
+38,Unemployed,0.6,111000.0,70000.0,48,Fair,600.0,2,Minimal,1
+31,Student,0.4,100000.0,57000.0,12,No history,500.0,2,Minimal,1
+27,Self-employed,6.1,1213000.0,1330000.0,24,Poor,9000.0,1,Moderate,1
+47,Salaried,7.9,458000.0,106000.0,60,Excellent,3800.0,2,Minimal,0
+32,Salaried,13.4,109000.0,50000.0,24,Good,0.0,0,Minimal,0
+54,Retired,20.4,374000.0,198000.0,48,No history,2700.0,1,Minimal,0
+29,Salaried,3.6,1100000.0,383000.0,60,Good,15300.0,1,Moderate,0
+42,Salaried,8.8,847000.0,277000.0,48,Fair,3100.0,1,Moderate,0
+35,Unemployed,0.8,411000.0,457000.0,60,Poor,0.0,0,Minimal,1
+30,Self-employed,4.3,659000.0,199000.0,48,Fair,17800.0,3,High,1
+44,Salaried,3.3,919000.0,324000.0,36,Excellent,0.0,0,High,0
+36,Salaried,2.4,383000.0,154000.0,48,Good,3500.0,2,Low,0
+45,Salaried,1.0,710000.0,297000.0,60,Good,3400.0,1,Minimal,0
+37,Salaried,0.3,1477000.0,789000.0,12,Good,3300.0,1,High,1
+26,Salaried,8.0,913000.0,384000.0,120,Excellent,6000.0,3,Moderate,0
+37,Salaried,6.5,749000.0,459000.0,48,No history,19400.0,2,Moderate,1
+39,Salaried,7.8,238000.0,125000.0,120,Good,1700.0,1,Minimal,0
+49,Salaried,12.7,592000.0,389000.0,84,Fair,1800.0,1,Minimal,0
+28,Unemployed,1.2,100000.0,117000.0,12,Poor,1200.0,2,Minimal,1
+38,Salaried,1.7,997000.0,277000.0,12,Good,3300.0,1,Low,0
+19,Salaried,,436000.0,612000.0,84,No history,4000.0,1,Moderate,1
+45,Salaried,4.0,814000.0,292000.0,24,Fair,,4,Low,1
+26,Self-employed,8.0,425000.0,315000.0,84,No history,0.0,0,Low,0
+18,Self-employed,0.0,1876000.0,1000000.0,120,No history,10000.0,3,High,0
+37,Salaried,2.8,351000.0,139000.0,60,Poor,0.0,0,High,0
+50,Salaried,1.6,705000.0,95000.0,48,Good,2700.0,1,Low,0
+21,Salaried,0.7,2690000.0,3678000.0,36,Poor,0.0,0,High,1
+26,Salaried,7.5,778000.0,228000.0,84,Excellent,5800.0,2,Low,1
+30,Salaried,0.9,405000.0,117000.0,48,Good,5200.0,2,Minimal,0
+26,Salaried,6.0,952000.0,911000.0,12,Poor,0.0,0,Moderate,1
+42,Salaried,12.8,1243000.0,626000.0,60,Excellent,3100.0,1,High,0
+29,Unemployed,3.2,266000.0,438000.0,36,Poor,0.0,0,Minimal,1
+30,Self-employed,3.8,242000.0,346000.0,24,Poor,200.0,2,Low,1
+44,Salaried,7.5,779000.0,592000.0,36,No history,2200.0,1,Moderate,0
+30,Salaried,8.8,222000.0,125000.0,84,Poor,1300.0,2,Minimal,0
+43,Self-employed,0.8,1906000.0,1499000.0,60,Fair,5600.0,1,High,0
+27,Self-employed,2.3,719000.0,147000.0,36,Excellent,2000.0,1,Moderate,0
+25,Salaried,1.9,511000.0,274000.0,60,Excellent,2900.0,2,Minimal,0
+18,Salaried,0.0,928000.0,490000.0,48,No history,3300.0,2,Moderate,0
+58,Salaried,3.1,865000.0,306000.0,36,Good,0.0,0,Moderate,0
+34,Salaried,0.3,340000.0,192000.0,24,Good,0.0,0,Minimal,0
+41,Self-employed,6.5,1739000.0,324000.0,60,No history,0.0,0,Minimal,0
+38,Salaried,15.4,652000.0,561000.0,24,Poor,0.0,0,Moderate,0
+40,Salaried,22.0,298000.0,329000.0,36,Excellent,,1,Minimal,0
+39,Salaried,21.0,1653000.0,343000.0,24,Good,0.0,0,High,0
+59,Salaried,17.4,1739000.0,916000.0,48,Poor,0.0,0,Moderate,0
+27,Student,0.1,255000.0,332000.0,12,Good,0.0,0,Minimal,1
+21,Self-employed,3.0,939000.0,590000.0,24,No history,300.0,3,Moderate,1
+27,Salaried,6.6,423000.0,104000.0,48,Poor,2500.0,2,Minimal,0
+23,Salaried,1.9,1093000.0,276000.0,84,No history,0.0,0,Moderate,0
+46,Self-employed,1.7,1890000.0,1573000.0,60,Excellent,9100.0,1,High,0
+47,Self-employed,0.8,1063000.0,1668000.0,36,Poor,10400.0,2,Minimal,1
+27,Salaried,9.0,1678000.0,398000.0,36,Good,9600.0,1,High,0
+23,Self-employed,5.0,467000.0,229000.0,36,No history,0.0,0,Low,0
+34,Salaried,2.5,1151000.0,334000.0,120,Good,3400.0,2,High,0
+53,Salaried,3.6,1112000.0,443000.0,24,Poor,16000.0,2,Low,1
+18,Salaried,0.0,287000.0,168000.0,60,Good,1300.0,1,Low,0
+44,Salaried,0.6,268000.0,125000.0,24,Excellent,4600.0,1,Minimal,0
+26,Salaried,2.8,449000.0,138000.0,60,No history,0.0,0,Moderate,0
+49,Self-employed,5.6,748000.0,1395000.0,24,Good,12300.0,2,Low,1
+26,Salaried,8.0,892000.0,386000.0,36,No history,5800.0,1,Moderate,0
+35,Salaried,0.2,572000.0,243000.0,36,Good,6600.0,2,Moderate,0
+21,Unemployed,0.1,156000.0,153000.0,48,Excellent,100.0,1,Minimal,0
+27,Salaried,1.1,614000.0,296000.0,36,No history,2300.0,1,Low,0
+53,Salaried,12.2,760000.0,319000.0,60,Good,8900.0,2,Low,1
+47,Salaried,9.3,970000.0,857000.0,120,No history,8400.0,1,Minimal,1
+34,Salaried,13.0,956000.0,235000.0,60,Fair,0.0,0,Low,0
+28,Salaried,9.8,688000.0,534000.0,12,Poor,10100.0,2,Moderate,1
+18,Salaried,0.0,744000.0,692000.0,12,No history,4100.0,1,Moderate,1
+34,Salaried,13.7,574000.0,421000.0,60,Fair,3200.0,2,High,0
+38,Salaried,0.9,1006000.0,429000.0,36,Poor,2200.0,1,High,0
+37,Unemployed,0.1,123000.0,59000.0,36,Fair,3200.0,2,Minimal,1
+37,Salaried,19.0,1881000.0,297000.0,84,No history,15600.0,2,,0
+26,Salaried,0.8,643000.0,283000.0,60,No history,11900.0,2,Moderate,1
+37,Salaried,7.3,805000.0,464000.0,48,Fair,5100.0,1,Moderate,0
+38,Salaried,0.9,431000.0,361000.0,36,No history,0.0,0,Minimal,0
+52,Salaried,1.3,542000.0,284000.0,12,Fair,25400.0,6,High,1
+59,Retired,26.9,424000.0,158000.0,24,No history,10200.0,3,Moderate,1
+36,Salaried,10.4,721000.0,201000.0,12,Excellent,17900.0,2,Moderate,0
+30,Salaried,11.5,513000.0,238000.0,36,Good,2500.0,1,Minimal,0
+37,Self-employed,2.9,371000.0,194000.0,120,Excellent,400.0,1,Minimal,0
+31,Salaried,13.0,747000.0,779000.0,24,Excellent,5200.0,2,Minimal,1
+30,Salaried,10.9,780000.0,375000.0,36,Fair,9300.0,2,Moderate,1
+37,Self-employed,19.0,1090000.0,378000.0,48,No history,12400.0,3,Low,0
+27,Self-employed,9.0,1461000.0,652000.0,120,Fair,5200.0,1,High,0
+45,Salaried,3.9,566000.0,198000.0,120,No history,2100.0,1,Low,0
+37,Salaried,19.0,259000.0,106000.0,48,Poor,0.0,0,Minimal,1
+41,Salaried,4.4,624000.0,72000.0,48,Fair,0.0,0,Moderate,0
+36,Salaried,11.9,264000.0,45000.0,60,Good,2600.0,2,Moderate,0
+30,Salaried,6.3,341000.0,76000.0,36,Good,8500.0,4,Low,0
+28,Self-employed,10.0,1311000.0,846000.0,60,No history,0.0,0,Moderate,0
+35,Salaried,4.9,924000.0,420000.0,60,No history,0.0,0,Moderate,1
+32,Salaried,0.6,458000.0,241000.0,24,Poor,8800.0,2,Low,1
+41,Self-employed,20.1,576000.0,582000.0,48,Good,1800.0,1,Low,0
+38,Salaried,8.1,666000.0,163000.0,36,Fair,0.0,0,Low,0
+23,Self-employed,5.0,273000.0,272000.0,24,No history,0.0,0,Minimal,1
+39,Self-employed,0.2,885000.0,542000.0,36,Poor,7400.0,2,Moderate,1
+23,Self-employed,5.0,589000.0,178000.0,48,No history,3800.0,1,Minimal,1
+31,Salaried,9.2,1932000.0,2405000.0,36,Excellent,9100.0,2,High,0
+35,Self-employed,17.0,445000.0,85000.0,36,Good,0.0,0,Minimal,0
+18,Salaried,0.0,1120000.0,259000.0,48,No history,16700.0,2,Low,0
+39,Salaried,16.6,520000.0,217000.0,36,Good,15400.0,3,Low,0
+40,Salaried,11.0,1255000.0,778000.0,12,Good,12300.0,1,High,0
+36,Salaried,,447000.0,189000.0,60,Excellent,1400.0,1,Low,0
+33,Salaried,0.8,975000.0,118000.0,60,Good,1700.0,1,Low,0
+34,Self-employed,8.9,582000.0,230000.0,36,No history,1600.0,1,Minimal,1
+27,Self-employed,9.0,472000.0,214000.0,48,,4000.0,1,Low,0
+35,Salaried,5.6,630000.0,1544000.0,24,Good,6000.0,1,High,1
+32,Salaried,11.1,933000.0,1077000.0,60,No history,9500.0,1,Moderate,0
+39,Salaried,1.4,819000.0,423000.0,36,Poor,4300.0,1,Moderate,1
+25,Salaried,0.0,1536000.0,364000.0,48,Poor,0.0,0,High,0
+41,Self-employed,2.3,1090000.0,649000.0,48,Excellent,9200.0,1,Low,0
+40,Salaried,1.0,154000.0,35000.0,36,Fair,3400.0,3,Low,0
+36,Salaried,4.3,542000.0,295000.0,24,Good,0.0,0,Minimal,0
+33,Salaried,12.6,245000.0,148000.0,84,Poor,1000.0,1,Minimal,1
+44,Unemployed,2.9,135000.0,50000.0,60,Good,0.0,0,Minimal,0
+20,Salaried,2.0,929000.0,521000.0,36,Good,0.0,0,Low,0
+43,Self-employed,5.6,345000.0,133000.0,36,No history,3200.0,1,Minimal,1
+41,Salaried,0.6,341000.0,113000.0,84,Poor,2600.0,2,Minimal,0
+41,Self-employed,14.7,844000.0,1079000.0,60,Fair,16100.0,2,Low,1
+42,Salaried,22.8,664000.0,460000.0,24,Good,0.0,0,High,0
+31,Self-employed,4.7,1695000.0,664000.0,60,Fair,10900.0,2,High,0
+35,Salaried,14.8,887000.0,259000.0,36,Fair,7700.0,2,Low,1
+45,Salaried,0.2,869000.0,465000.0,84,Good,4900.0,1,Moderate,0
+43,Salaried,23.5,2027000.0,1392000.0,24,Good,16800.0,1,Moderate,0
+40,Salaried,2.2,503000.0,415000.0,120,Good,2600.0,1,Moderate,1
+21,Salaried,3.0,667000.0,820000.0,36,Fair,4200.0,2,Moderate,1
+44,Self-employed,12.8,445000.0,286000.0,84,Good,3200.0,1,Minimal,0
+51,Salaried,1.2,755000.0,176000.0,24,Good,0.0,0,Low,0
+49,Self-employed,8.0,1295000.0,2274000.0,36,Good,12000.0,1,High,1
+41,Self-employed,2.6,1478000.0,1485000.0,24,No history,0.0,0,Moderate,1
+21,Salaried,0.4,638000.0,519000.0,48,Good,0.0,0,Minimal,0
+48,Salaried,7.7,473000.0,532000.0,24,,2300.0,2,Minimal,1
+36,Self-employed,8.9,487000.0,89000.0,48,Excellent,300.0,1,Minimal,0
+18,Salaried,0.0,302000.0,113000.0,48,No history,4200.0,2,Minimal,0
+42,Salaried,3.5,717000.0,246000.0,60,No history,0.0,0,Moderate,0
+22,Unemployed,0.0,341000.0,349000.0,36,No history,2400.0,2,Minimal,1
+24,Self-employed,0.4,186000.0,42000.0,36,Fair,1000.0,2,Minimal,1
+31,Salaried,7.4,211000.0,82000.0,24,Good,1100.0,1,Low,0
+52,Salaried,3.4,1447000.0,1828000.0,36,Good,0.0,0,Moderate,0
+34,Salaried,0.0,268000.0,194000.0,48,Fair,4100.0,2,Low,0
+41,Salaried,3.5,805000.0,300000.0,24,Poor,4100.0,1,Low,1
+57,Self-employed,0.5,343000.0,546000.0,48,Poor,900.0,1,Minimal,1
+56,Retired,16.1,579000.0,118000.0,24,Good,2800.0,1,Low,0
+37,Salaried,3.0,1027000.0,655000.0,36,Fair,4800.0,1,Moderate,0
+35,Salaried,5.9,754000.0,311000.0,36,Excellent,20800.0,3,Minimal,0
+24,Salaried,2.9,1051000.0,695000.0,48,No history,12300.0,1,High,0
+30,Self-employed,2.4,718000.0,287000.0,60,Good,1600.0,2,Moderate,0
+43,Salaried,0.1,886000.0,247000.0,12,Fair,6400.0,2,Low,0
+42,Salaried,3.1,1823000.0,996000.0,36,Good,5500.0,1,High,0
+39,Salaried,6.7,1267000.0,260000.0,24,Excellent,35800.0,3,Moderate,0
+49,Self-employed,0.2,476000.0,319000.0,36,Good,2600.0,1,Minimal,0
+30,Salaried,6.6,446000.0,173000.0,60,Excellent,1900.0,2,Low,0
+37,Salaried,10.5,630000.0,542000.0,48,Excellent,1800.0,1,Minimal,0
+46,Salaried,4.7,600000.0,215000.0,60,Poor,1100.0,1,Minimal,1
+44,Salaried,4.0,704000.0,218000.0,60,Fair,6600.0,1,High,0
+50,Retired,23.0,280000.0,172000.0,36,Good,1100.0,1,Minimal,0
+42,Self-employed,7.7,1053000.0,1106000.0,36,Poor,0.0,0,Low,1
+35,Self-employed,8.1,754000.0,95000.0,24,No history,8200.0,1,Low,0
+42,Salaried,7.3,852000.0,438000.0,36,Poor,0.0,0,Low,0
+27,Salaried,9.0,712000.0,506000.0,48,Excellent,2100.0,1,High,0
+20,Salaried,2.0,931000.0,178000.0,48,Fair,2600.0,1,Moderate,0
+44,Salaried,3.9,351000.0,95000.0,60,Good,2200.0,1,Low,0
+37,Salaried,5.2,1633000.0,1174000.0,48,Good,0.0,0,High,0
+41,Self-employed,15.1,953000.0,267000.0,12,Good,8800.0,1,High,0
+19,Salaried,1.0,843000.0,267000.0,48,Excellent,10300.0,2,Minimal,0
+34,Salaried,12.1,1023000.0,1463000.0,84,No history,15200.0,2,High,1
+31,Self-employed,0.3,1245000.0,324000.0,84,Good,0.0,0,High,0
+28,Salaried,1.6,993000.0,272000.0,12,Excellent,3000.0,1,Moderate,1
+18,Salaried,0.0,743000.0,80000.0,36,No history,5600.0,1,High,0
+34,Salaried,16.0,685000.0,162000.0,36,Good,3900.0,1,Moderate,0
+48,Self-employed,0.7,280000.0,61000.0,48,Excellent,0.0,0,Minimal,0
+42,Salaried,6.8,785000.0,1120000.0,60,Fair,0.0,0,Moderate,0
+31,Salaried,8.6,597000.0,619000.0,12,Fair,2900.0,1,Low,1
+38,Salaried,0.9,555000.0,117000.0,84,Fair,0.0,0,,0
+46,Self-employed,,2608000.0,4371000.0,36,Poor,0.0,0,Low,1
+18,Salaried,0.0,235000.0,183000.0,120,No history,0.0,0,Minimal,1
+37,Salaried,0.6,678000.0,287000.0,60,No history,0.0,0,Low,0
+44,Salaried,6.5,1356000.0,1082000.0,36,Fair,0.0,0,High,1
+46,Self-employed,0.1,1166000.0,708000.0,120,No history,10600.0,2,High,0
+57,Self-employed,5.0,1426000.0,415000.0,36,No history,23700.0,2,Low,1
+50,Salaried,2.9,335000.0,52000.0,24,Good,1500.0,1,Low,0
+41,Salaried,0.4,387000.0,103000.0,24,Good,600.0,1,Minimal,1
+41,Salaried,23.0,1104000.0,523000.0,48,Good,5800.0,2,Low,0
+47,Unemployed,0.6,140000.0,53000.0,60,Good,2200.0,2,Low,0
+32,Student,1.7,341000.0,101000.0,36,Excellent,0.0,0,Minimal,0
+38,Self-employed,2.9,802000.0,712000.0,84,Good,4000.0,2,High,0
+48,Salaried,10.2,804000.0,193000.0,24,Poor,1900.0,2,High,0
+60,Salaried,10.2,920000.0,774000.0,120,Good,0.0,0,Low,0
+36,Self-employed,7.6,638000.0,223000.0,48,Fair,20300.0,6,Moderate,0
+37,Salaried,9.6,767000.0,391000.0,60,Fair,3100.0,1,Moderate,1
+40,Unemployed,0.2,113000.0,26000.0,36,Fair,0.0,0,Minimal,0
+53,Retired,14.2,367000.0,173000.0,48,Excellent,1300.0,1,Minimal,1
+38,Salaried,11.0,558000.0,161000.0,36,Good,2500.0,3,Moderate,0
+54,Salaried,13.6,859000.0,133000.0,36,Fair,300.0,1,Low,0
+27,Salaried,9.0,328000.0,154000.0,84,Good,1200.0,1,Minimal,0
+36,Self-employed,8.3,329000.0,151000.0,60,No history,2900.0,2,Minimal,0
+36,Salaried,1.1,855000.0,691000.0,60,,6900.0,1,Moderate,0
+47,Unemployed,2.5,191000.0,109000.0,36,Good,0.0,0,Minimal,0
+49,Salaried,3.0,398000.0,99000.0,36,No history,0.0,0,Minimal,0
+21,Unemployed,0.4,146000.0,47000.0,48,No history,300.0,1,Minimal,1
+28,Self-employed,0.3,389000.0,38000.0,120,Good,3000.0,1,Minimal,0
+42,Salaried,7.5,2171000.0,503000.0,60,No history,64800.0,4,High,0
+31,Salaried,6.1,295000.0,322000.0,24,Excellent,0.0,0,Minimal,1
+21,Salaried,3.0,1738000.0,2178000.0,60,No history,33000.0,3,High,1
+49,Salaried,8.0,452000.0,350000.0,84,Good,1500.0,2,Low,0
+43,Self-employed,13.0,984000.0,567000.0,60,,13400.0,2,Moderate,0
+43,Self-employed,10.9,663000.0,458000.0,60,Good,0.0,0,Moderate,1
+33,Salaried,2.0,545000.0,353000.0,48,Fair,900.0,1,Low,0
+49,Salaried,13.8,1253000.0,196000.0,48,No history,0.0,0,High,0
+35,Salaried,7.3,1106000.0,300000.0,36,Excellent,3300.0,1,High,0
+50,Salaried,8.5,609000.0,618000.0,60,Excellent,0.0,0,Minimal,1
+28,Student,0.1,100000.0,101000.0,36,Fair,700.0,1,Minimal,1
+29,Student,2.2,421000.0,233000.0,24,Good,0.0,0,Minimal,0
+40,Salaried,2.2,1457000.0,566000.0,84,Fair,7100.0,1,High,0
+30,Salaried,4.4,743000.0,275000.0,84,Poor,0.0,0,Low,1
+45,Self-employed,11.2,653000.0,219000.0,24,Poor,1800.0,1,Low,0
+41,Self-employed,7.4,873000.0,229000.0,60,Good,5500.0,1,High,1
+28,Salaried,10.0,758000.0,104000.0,48,Good,6900.0,1,Moderate,0
+39,Salaried,21.0,1527000.0,797000.0,36,Fair,0.0,0,High,0
+34,Salaried,7.5,417000.0,148000.0,36,Excellent,,2,Minimal,0
+48,Salaried,5.0,700000.0,289000.0,24,Fair,1200.0,1,Low,1
+31,Salaried,8.1,463000.0,659000.0,36,Fair,12600.0,3,Minimal,0
+33,Salaried,15.0,1555000.0,1078000.0,24,Good,0.0,0,High,0
+51,Salaried,2.5,1822000.0,551000.0,48,Poor,32700.0,5,High,0
+63,Self-employed,1.8,670000.0,461000.0,120,Excellent,5900.0,1,Low,0
+60,Salaried,3.9,922000.0,166000.0,36,Excellent,1800.0,2,High,1
+39,Salaried,21.0,1715000.0,1597000.0,24,No history,22600.0,2,Low,0
+40,Salaried,10.0,615000.0,345000.0,48,Poor,1700.0,1,Minimal,0
+55,Salaried,12.2,443000.0,185000.0,24,Excellent,0.0,0,Low,0
+37,Salaried,1.0,1180000.0,807000.0,24,Fair,0.0,0,Low,1
+27,Salaried,7.7,939000.0,1133000.0,24,Fair,8300.0,1,High,0
+39,Salaried,0.6,592000.0,208000.0,60,Excellent,5700.0,1,Moderate,0
+43,Salaried,15.5,1702000.0,428000.0,36,Good,8300.0,1,High,0
+29,Self-employed,0.4,792000.0,1460000.0,60,Fair,3600.0,1,Moderate,1
+20,Salaried,2.0,253000.0,121000.0,60,No history,1900.0,1,Minimal,0
+22,Salaried,0.5,802000.0,993000.0,36,No history,0.0,0,Low,1
+45,Self-employed,0.0,671000.0,206000.0,24,Excellent,5100.0,3,Minimal,0
+30,Salaried,8.1,2007000.0,1213000.0,12,Excellent,9200.0,1,High,0
+36,Salaried,0.5,657000.0,206000.0,60,Good,4200.0,1,Minimal,0
+40,Salaried,9.9,648000.0,461000.0,48,Good,2500.0,2,Minimal,0
+45,Unemployed,0.1,210000.0,83000.0,84,Good,2300.0,1,Low,0
+34,Salaried,13.6,858000.0,264000.0,48,Good,0.0,0,Low,0
+43,Salaried,5.0,320000.0,411000.0,24,Excellent,0.0,0,Minimal,1
+28,Self-employed,7.4,795000.0,469000.0,36,Good,8500.0,2,High,0
+34,Salaried,0.0,551000.0,71000.0,36,Good,4400.0,1,High,0
+27,Salaried,0.5,1437000.0,585000.0,24,Good,0.0,0,Low,0
+50,Salaried,1.0,2496000.0,655000.0,24,Good,118700.0,4,Minimal,0
+38,Salaried,3.0,368000.0,80000.0,60,Poor,1100.0,1,Minimal,0
+30,Salaried,,404000.0,131000.0,48,Poor,0.0,0,Low,0
+34,Salaried,16.0,482000.0,168000.0,36,Excellent,0.0,0,Low,0
+36,Salaried,8.4,499000.0,241000.0,24,Excellent,0.0,0,Minimal,0
+46,Salaried,11.0,501000.0,142000.0,24,Fair,1900.0,1,Minimal,0
+20,Unemployed,1.5,173000.0,25000.0,36,Excellent,4300.0,3,Low,0
+27,Salaried,2.3,1230000.0,412000.0,60,Poor,0.0,0,Moderate,0
+34,Salaried,16.0,375000.0,313000.0,36,Good,0.0,0,Minimal,0
+66,Salaried,15.7,328000.0,64000.0,60,No history,600.0,2,Minimal,0
+49,Self-employed,4.6,263000.0,185000.0,36,Good,0.0,0,Low,0
+37,Salaried,6.2,1288000.0,819000.0,48,Fair,0.0,0,High,0
+46,Salaried,,1645000.0,583000.0,60,Excellent,21100.0,2,High,0
+61,Salaried,2.1,290000.0,168000.0,36,Excellent,0.0,0,Minimal,0
+35,Salaried,1.1,272000.0,79000.0,36,Good,1700.0,2,Low,0
+34,Salaried,16.0,823000.0,301000.0,12,No history,0.0,0,Minimal,0
+51,Salaried,1.7,1226000.0,300000.0,24,No history,13000.0,2,Moderate,1
+43,Unemployed,0.3,290000.0,185000.0,60,Fair,4200.0,2,Minimal,0
+45,Salaried,1.8,748000.0,856000.0,12,Fair,1400.0,1,Low,1
+32,Self-employed,1.4,1024000.0,313000.0,24,Poor,2300.0,1,Low,0
+59,Retired,19.8,474000.0,485000.0,36,Good,3800.0,1,Minimal,1
+57,Salaried,3.6,505000.0,60000.0,84,No history,4700.0,1,Minimal,0
+44,Self-employed,4.5,2072000.0,554000.0,120,Good,18100.0,1,Moderate,0
+46,Salaried,2.4,677000.0,167000.0,60,No history,4600.0,1,Low,0
+18,Self-employed,0.0,377000.0,541000.0,36,Excellent,9300.0,3,Low,1
+45,Self-employed,4.6,561000.0,181000.0,24,Fair,6700.0,3,,1
+36,Self-employed,18.0,351000.0,275000.0,36,Fair,0.0,0,Minimal,0
+43,Salaried,6.4,710000.0,89000.0,12,Fair,0.0,0,Low,0
+46,Unemployed,2.4,309000.0,157000.0,36,Good,2300.0,1,Low,0
+34,Salaried,0.9,333000.0,227000.0,60,Good,0.0,0,Moderate,0
+19,Salaried,0.5,1235000.0,570000.0,48,No history,8500.0,2,High,0
+42,Self-employed,3.3,2269000.0,185000.0,84,Good,55600.0,2,High,0
+30,Salaried,12.0,912000.0,483000.0,36,Good,10700.0,1,Moderate,0
+34,Unemployed,1.1,100000.0,80000.0,36,Fair,0.0,0,Minimal,1
+31,Self-employed,11.0,482000.0,535000.0,60,No history,4800.0,1,Minimal,0
+34,Salaried,1.0,556000.0,340000.0,24,Good,5400.0,2,Minimal,1
+18,Salaried,0.0,327000.0,52000.0,24,Excellent,1700.0,1,Low,0
+51,Unemployed,0.7,100000.0,41000.0,120,Excellent,200.0,1,Moderate,1
+41,Salaried,9.9,630000.0,534000.0,36,No history,12500.0,3,Moderate,1
+50,Salaried,2.2,612000.0,170000.0,84,Good,2900.0,2,Low,0
+60,Salaried,7.3,990000.0,674000.0,36,Fair,0.0,0,High,1
+38,Salaried,1.0,345000.0,120000.0,84,Excellent,11800.0,3,Moderate,0
+18,Self-employed,0.0,1946000.0,976000.0,60,No history,23100.0,1,Moderate,1
+28,Salaried,9.7,1301000.0,1004000.0,36,Fair,8900.0,1,High,1
+25,Salaried,7.0,1155000.0,345000.0,12,Fair,3500.0,2,High,0
+32,Salaried,1.2,468000.0,1413000.0,48,Fair,2300.0,2,Minimal,1
+39,Salaried,6.9,1841000.0,960000.0,36,Good,15000.0,1,Moderate,0
+18,Salaried,0.0,548000.0,323000.0,36,Excellent,0.0,0,Low,0
+42,Salaried,2.2,1836000.0,537000.0,60,Good,0.0,0,High,0
+21,Salaried,3.0,1228000.0,604000.0,36,No history,7300.0,1,Moderate,0
+41,Self-employed,13.8,483000.0,192000.0,24,Good,0.0,0,Minimal,1
+37,Self-employed,1.1,547000.0,100000.0,84,Excellent,1900.0,1,Low,0
+35,Unemployed,0.6,466000.0,82000.0,60,Poor,0.0,0,Low,0
+37,Salaried,9.6,1258000.0,716000.0,60,Good,25400.0,2,High,0
+32,Self-employed,5.3,672000.0,300000.0,36,Good,3200.0,2,High,0
+31,Self-employed,8.0,839000.0,72000.0,120,Good,1800.0,1,Moderate,0
+19,Self-employed,1.0,783000.0,92000.0,36,No history,6500.0,4,High,1
+38,Self-employed,5.2,478000.0,185000.0,36,Poor,0.0,0,Low,0
+58,Salaried,2.4,607000.0,274000.0,24,Excellent,8600.0,2,High,0
+60,Salaried,1.8,468000.0,328000.0,60,Poor,4200.0,1,Low,1
+53,Self-employed,6.9,587000.0,124000.0,60,Excellent,0.0,0,High,1
+46,Self-employed,2.7,922000.0,640000.0,84,Excellent,6700.0,1,Low,0
+31,Salaried,1.2,395000.0,153000.0,12,Good,0.0,0,Minimal,1
+54,Salaried,4.6,1032000.0,351000.0,12,Good,7500.0,2,High,1
+37,Salaried,3.1,725000.0,312000.0,84,Good,2100.0,1,Low,0
+37,Salaried,1.9,1026000.0,919000.0,24,No history,11900.0,2,High,1
+35,Self-employed,0.7,1142000.0,775000.0,36,Fair,0.0,0,High,1
+39,Salaried,8.6,1427000.0,1201000.0,24,Poor,,3,High,0
+33,Salaried,15.0,1075000.0,325000.0,36,Poor,0.0,0,Low,1
+37,Salaried,19.0,1162000.0,456000.0,24,Poor,16300.0,3,Moderate,0
+26,Salaried,0.8,604000.0,134000.0,12,Poor,0.0,0,Moderate,0
+34,Salaried,7.0,969000.0,319000.0,120,Poor,4500.0,1,Moderate,0
+63,Retired,19.5,241000.0,88000.0,24,Fair,0.0,0,Minimal,0
+37,Salaried,8.8,629000.0,220000.0,36,Good,0.0,0,Moderate,0
+35,Salaried,6.8,1067000.0,801000.0,24,Good,0.0,0,Moderate,0
+44,Unemployed,2.5,165000.0,103000.0,60,Fair,1200.0,2,Minimal,1
+46,Self-employed,2.2,908000.0,703000.0,60,Good,1100.0,1,High,0
+26,Salaried,5.7,391000.0,201000.0,84,Good,4800.0,5,Low,0
+36,Salaried,3.6,1456000.0,1381000.0,36,Good,7100.0,1,Low,0
+48,Salaried,15.4,556000.0,283000.0,60,Excellent,6800.0,2,Low,1
+41,Unemployed,0.2,206000.0,182000.0,60,No history,0.0,0,Minimal,1
+39,Salaried,6.2,694000.0,455000.0,60,Good,0.0,0,Moderate,0
+55,Unemployed,0.6,278000.0,212000.0,24,Excellent,2000.0,2,Moderate,1
+31,Salaried,9.3,586000.0,265000.0,36,Good,0.0,0,Moderate,0
+39,Self-employed,6.5,426000.0,90000.0,48,No history,300.0,2,Low,1
+32,Salaried,6.1,247000.0,46000.0,36,Excellent,200.0,1,Minimal,1
+54,Salaried,14.5,640000.0,1079000.0,60,No history,5500.0,2,Moderate,1
+18,Self-employed,0.0,360000.0,219000.0,48,No history,600.0,1,Minimal,1
+31,Salaried,3.7,921000.0,580000.0,60,Excellent,5100.0,1,High,0
+32,Salaried,12.1,1641000.0,695000.0,60,No history,5200.0,3,High,0
+45,Salaried,18.0,229000.0,80000.0,36,Good,1100.0,2,Low,0
+45,Self-employed,2.9,351000.0,1072000.0,24,No history,2500.0,2,Minimal,1
+53,Salaried,4.2,817000.0,186000.0,24,Good,800.0,2,,0
+21,Salaried,3.0,1346000.0,610000.0,36,No history,15700.0,2,High,0
+46,Salaried,28.0,939000.0,429000.0,120,No history,7400.0,1,Low,0
+35,Salaried,8.4,857000.0,194000.0,24,Good,15900.0,2,Moderate,0
+31,Student,1.4,177000.0,37000.0,60,Poor,1500.0,1,Minimal,0
+44,Salaried,5.3,956000.0,286000.0,24,Poor,13700.0,1,Moderate,1
+28,Self-employed,3.5,1780000.0,672000.0,48,Good,7400.0,1,Moderate,0
+18,Self-employed,0.0,974000.0,336000.0,84,No history,15600.0,2,Moderate,0
+34,Salaried,5.8,353000.0,283000.0,36,Poor,2500.0,1,Minimal,1
+22,Salaried,4.0,530000.0,116000.0,24,No history,1400.0,1,Moderate,1
+31,Salaried,9.6,814000.0,500000.0,36,Good,0.0,0,Moderate,1
+42,Salaried,10.1,465000.0,571000.0,60,Good,3400.0,1,Low,1
+41,Salaried,6.0,607000.0,512000.0,48,Poor,0.0,0,Moderate,0
+55,Salaried,15.0,569000.0,128000.0,48,Good,3900.0,1,Low,0
+36,Salaried,7.3,482000.0,33000.0,24,Fair,0.0,0,Minimal,0
+21,Self-employed,1.0,1029000.0,842000.0,60,Fair,0.0,0,High,0
+30,Salaried,9.9,586000.0,382000.0,60,Good,6500.0,2,Low,0
+28,Salaried,10.0,398000.0,128000.0,36,Fair,3300.0,1,Low,0
+25,Self-employed,3.2,483000.0,525000.0,24,Fair,2500.0,1,Minimal,1
+43,Salaried,14.1,770000.0,280000.0,48,No history,11900.0,2,Low,0
+31,Salaried,2.7,2181000.0,1105000.0,60,Good,14200.0,1,High,0
+18,Unemployed,0.0,191000.0,46000.0,36,No history,0.0,0,Minimal,0
+46,Unemployed,1.0,379000.0,220000.0,48,Good,1200.0,1,Low,0
+37,Salaried,0.0,869000.0,310000.0,60,Fair,10100.0,2,High,0
+42,Salaried,1.7,205000.0,70000.0,84,Good,3200.0,2,Minimal,0
+39,Salaried,9.6,894000.0,852000.0,12,Good,3400.0,3,Low,1
+45,Salaried,19.8,495000.0,269000.0,60,Fair,2300.0,1,Low,0
+38,Self-employed,6.4,349000.0,62000.0,12,Fair,3300.0,2,Minimal,1
+52,Salaried,10.7,403000.0,298000.0,24,Fair,2600.0,2,Minimal,1
+43,Self-employed,4.2,1945000.0,1583000.0,60,Fair,9000.0,1,High,1
+42,Salaried,3.9,287000.0,79000.0,24,Excellent,1500.0,1,Minimal,0
+43,Salaried,6.9,502000.0,184000.0,48,Fair,4100.0,3,Minimal,0
+22,Self-employed,2.1,1345000.0,658000.0,60,No history,5600.0,1,High,1
+36,Salaried,15.4,1102000.0,443000.0,60,,9400.0,1,Moderate,0
+35,Self-employed,0.1,270000.0,138000.0,60,Poor,3000.0,1,Low,0
+40,Self-employed,5.3,687000.0,495000.0,48,Good,4200.0,1,Low,1
+23,Salaried,5.0,522000.0,179000.0,36,No history,6300.0,2,Minimal,1
+56,Self-employed,5.9,660000.0,1206000.0,120,Fair,0.0,0,Moderate,1
+39,Salaried,3.0,1032000.0,307000.0,36,Fair,11300.0,2,Moderate,0
+25,Self-employed,4.6,528000.0,176000.0,24,Fair,0.0,0,Low,0
+19,Student,1.0,112000.0,190000.0,36,No history,800.0,2,Minimal,1
+35,Salaried,5.7,1567000.0,3487000.0,48,Excellent,39100.0,5,,1
+37,Salaried,13.0,269000.0,130000.0,36,Fair,1400.0,1,Minimal,1
+30,Salaried,12.0,602000.0,252000.0,120,No history,7700.0,2,Minimal,0
+39,Salaried,21.0,1028000.0,242000.0,36,Poor,22700.0,3,Moderate,0
+31,Salaried,6.4,353000.0,350000.0,24,Good,3900.0,1,Minimal,1
+44,Salaried,1.4,472000.0,250000.0,48,No history,13200.0,2,Low,0
+30,Salaried,9.8,350000.0,95000.0,24,No history,200.0,1,Low,0
+38,Salaried,3.1,742000.0,456000.0,48,Good,0.0,0,Moderate,0
+49,Salaried,6.0,496000.0,571000.0,36,Poor,3000.0,1,Minimal,1
+66,Retired,13.3,578000.0,426000.0,36,Good,3200.0,1,Moderate,0
+27,Salaried,1.1,1175000.0,2332000.0,60,Excellent,9900.0,2,Low,0
+33,Salaried,15.0,779000.0,782000.0,48,Good,14700.0,3,Moderate,0
+29,Unemployed,0.2,134000.0,84000.0,12,Poor,700.0,2,Minimal,0
+47,Self-employed,4.1,834000.0,386000.0,48,Fair,6100.0,2,High,0
+25,Salaried,4.0,709000.0,479000.0,48,Good,0.0,0,Low,0
+33,Salaried,0.1,337000.0,351000.0,36,Good,17300.0,4,Minimal,0
+38,Salaried,2.0,1219000.0,1006000.0,36,Poor,37700.0,2,High,1
+27,Unemployed,0.0,187000.0,175000.0,48,Fair,2200.0,1,Low,1
+27,Salaried,9.0,1114000.0,608000.0,60,No history,17000.0,2,Low,0
+33,Salaried,0.1,311000.0,242000.0,60,Excellent,1600.0,1,Minimal,0
+18,Self-employed,0.0,1126000.0,1172000.0,84,Fair,0.0,0,Moderate,0
+22,Salaried,4.0,2206000.0,936000.0,48,Fair,65400.0,3,Minimal,1
+33,Self-employed,1.9,993000.0,202000.0,24,Good,0.0,0,High,0
+40,Salaried,2.8,304000.0,441000.0,60,No history,2000.0,1,Minimal,1
+36,Salaried,0.9,679000.0,469000.0,24,Good,2000.0,1,Low,0
+18,Salaried,0.0,638000.0,226000.0,12,Fair,10500.0,2,Low,1
+33,Salaried,11.1,827000.0,455000.0,24,No history,5300.0,2,Minimal,0
+47,Salaried,4.9,608000.0,245000.0,12,Good,1700.0,1,Moderate,0
+44,Salaried,4.5,907000.0,141000.0,36,Fair,13400.0,3,Low,0
+37,Self-employed,1.9,545000.0,228000.0,36,Fair,0.0,0,Minimal,0
+28,Self-employed,5.4,829000.0,155000.0,120,Poor,3900.0,1,Moderate,0
+45,Salaried,1.2,455000.0,245000.0,84,Fair,3700.0,3,Low,1
+32,Salaried,3.8,723000.0,318000.0,60,Excellent,0.0,0,Low,0
+25,Student,1.3,232000.0,229000.0,60,Excellent,1400.0,1,Minimal,1
+29,Unemployed,1.4,127000.0,55000.0,24,No history,1400.0,2,Low,1
+54,Salaried,5.5,1007000.0,607000.0,24,Fair,4200.0,1,High,0
+40,Self-employed,0.1,424000.0,165000.0,60,Excellent,0.0,0,Minimal,0
+51,Salaried,9.5,587000.0,217000.0,60,Poor,0.0,0,Low,0
+33,Unemployed,1.6,147000.0,28000.0,12,Fair,500.0,1,Moderate,0
+48,Salaried,8.9,1433000.0,1289000.0,36,Fair,0.0,0,Moderate,0
+31,Self-employed,1.1,457000.0,241000.0,24,Fair,5900.0,4,Minimal,1
+36,Salaried,0.6,1303000.0,421000.0,48,No history,1400.0,1,High,1
+65,Salaried,24.6,351000.0,190000.0,36,Good,1700.0,1,Minimal,0
+46,Salaried,13.0,682000.0,246000.0,36,Excellent,0.0,0,Minimal,0
+32,Salaried,3.0,1126000.0,332000.0,48,Fair,6500.0,1,Low,1
+37,Salaried,6.1,1028000.0,571000.0,60,Good,0.0,0,Low,1
+42,Self-employed,1.6,401000.0,417000.0,84,Fair,2100.0,2,Minimal,1
+51,Self-employed,4.9,368000.0,146000.0,36,Fair,16000.0,3,Minimal,0
+33,Salaried,10.9,1188000.0,222000.0,36,Fair,0.0,0,Moderate,0
+19,Salaried,1.0,330000.0,105000.0,84,No history,0.0,0,Moderate,0
+35,Salaried,5.8,961000.0,1460000.0,12,Excellent,3400.0,1,Moderate,1
+38,Self-employed,20.0,621000.0,173000.0,60,Good,0.0,0,,0
+39,Salaried,3.5,677000.0,692000.0,12,Good,1100.0,1,Low,1
+52,Salaried,1.5,2417000.0,977000.0,36,Excellent,31300.0,3,High,0
+41,Salaried,0.4,1563000.0,1195000.0,84,Good,0.0,0,High,1
+47,Self-employed,7.3,1182000.0,521000.0,36,Good,51100.0,3,High,0
+26,Unemployed,1.0,100000.0,20000.0,12,No history,700.0,1,Minimal,1
+48,Salaried,12.4,883000.0,319000.0,24,Poor,7500.0,1,Minimal,0
+61,Salaried,0.9,684000.0,1275000.0,120,Poor,7600.0,1,Low,1
+47,Salaried,19.5,743000.0,322000.0,36,Poor,0.0,0,High,1
+41,Salaried,3.4,1429000.0,974000.0,36,Good,7300.0,1,Moderate,0
+40,Salaried,12.1,284000.0,108000.0,84,Good,0.0,0,Low,0
+58,Retired,34.9,471000.0,204000.0,84,Fair,0.0,0,Minimal,0
+28,Salaried,2.5,723000.0,421000.0,24,Excellent,0.0,0,Low,0
+37,Salaried,1.5,440000.0,283000.0,24,Good,4100.0,1,Minimal,0
+43,Salaried,5.6,1813000.0,3625000.0,84,Poor,700.0,2,High,1
+46,Salaried,9.6,356000.0,167000.0,36,Good,1200.0,1,Minimal,1
+33,Salaried,2.3,683000.0,287000.0,36,No history,5600.0,3,Low,0
+41,Salaried,5.2,723000.0,222000.0,24,Good,5500.0,2,Moderate,0
+35,Salaried,1.4,197000.0,40000.0,36,Good,200.0,1,Low,0
+39,Salaried,13.9,338000.0,56000.0,84,Excellent,1300.0,1,,0
+37,Salaried,3.0,395000.0,287000.0,84,Poor,2100.0,2,Low,0
+25,Salaried,5.1,1070000.0,151000.0,24,Good,19900.0,3,High,0
+38,Salaried,1.9,1133000.0,1336000.0,48,Good,2200.0,1,High,0
+48,Salaried,4.6,956000.0,790000.0,24,Excellent,500.0,2,Moderate,0
+27,Salaried,8.0,811000.0,317000.0,36,Excellent,1500.0,1,Moderate,0
+35,Salaried,3.7,200000.0,45000.0,60,Poor,1400.0,2,Minimal,1
+45,Salaried,12.0,829000.0,399000.0,24,Good,3600.0,1,Low,0
+26,Salaried,3.6,511000.0,245000.0,48,Fair,0.0,0,Minimal,0
+40,Salaried,2.8,1295000.0,1274000.0,24,Good,8800.0,3,Moderate,0
+26,Salaried,6.7,1481000.0,433000.0,24,No history,11300.0,1,Moderate,0
+50,Salaried,17.9,2688000.0,995000.0,48,Good,0.0,0,Low,0
+63,Retired,30.2,584000.0,267000.0,36,Good,5700.0,1,High,0
+60,Self-employed,15.7,1255000.0,496000.0,24,No history,0.0,0,High,1
+36,Salaried,3.5,382000.0,120000.0,36,Poor,0.0,0,Minimal,0
+46,Salaried,,729000.0,113000.0,60,No history,8900.0,1,Low,0
+39,Salaried,4.0,343000.0,56000.0,36,Poor,4200.0,2,Low,1
+39,Salaried,21.0,1297000.0,396000.0,48,Good,8900.0,1,Low,0
+55,Salaried,22.5,405000.0,166000.0,24,Good,3400.0,2,Minimal,0
+23,Salaried,3.5,602000.0,545000.0,48,Poor,0.0,0,Moderate,0
+50,Salaried,7.2,445000.0,945000.0,12,Good,2000.0,3,Minimal,1
+37,Salaried,6.0,535000.0,772000.0,12,Good,13300.0,3,Moderate,1
+53,Salaried,3.1,872000.0,534000.0,24,Excellent,11000.0,4,Moderate,0
+40,Self-employed,1.1,508000.0,815000.0,60,Good,0.0,0,Low,1
+31,Salaried,9.5,811000.0,356000.0,24,Fair,12600.0,2,Low,0
+41,Salaried,0.1,375000.0,126000.0,36,Excellent,0.0,0,Low,0
+46,Self-employed,19.0,1783000.0,3796000.0,120,Fair,14600.0,1,High,0
+38,Salaried,1.1,462000.0,109000.0,24,Excellent,7300.0,3,Low,1
+43,Salaried,8.0,1244000.0,450000.0,24,Good,3500.0,1,Moderate,1
+32,Salaried,0.3,2163000.0,863000.0,24,Fair,0.0,0,High,0
+18,Salaried,0.0,168000.0,205000.0,48,No history,3000.0,3,Minimal,0
+48,Salaried,17.1,441000.0,142000.0,84,Good,3400.0,2,Low,0
+46,Self-employed,2.2,626000.0,492000.0,12,Excellent,2300.0,1,Minimal,1
+40,Salaried,12.1,1409000.0,512000.0,48,No history,10800.0,2,Low,0
+39,Salaried,2.9,514000.0,110000.0,12,Fair,3100.0,1,Low,0
+49,Salaried,2.3,827000.0,456000.0,120,Good,5300.0,2,Low,0
+33,Salaried,14.8,500000.0,264000.0,36,Excellent,0.0,0,Minimal,0
+30,Salaried,1.0,905000.0,202000.0,48,Fair,2500.0,2,Moderate,0
+36,Salaried,16.5,387000.0,104000.0,24,Poor,0.0,0,Moderate,0
+51,Salaried,3.4,1079000.0,305000.0,36,Fair,2600.0,1,Moderate,0
+23,Salaried,5.0,129000.0,114000.0,60,No history,800.0,1,Minimal,0
+51,Self-employed,5.8,253000.0,162000.0,24,Good,0.0,0,Minimal,0
+31,Student,1.2,366000.0,202000.0,24,Poor,800.0,1,Low,0
+26,Salaried,2.0,734000.0,478000.0,36,No history,10400.0,3,Moderate,0
+52,Self-employed,1.5,422000.0,147000.0,60,Fair,1800.0,1,Minimal,0
+37,Self-employed,7.9,2538000.0,1640000.0,84,Fair,0.0,0,High,0
+24,Salaried,6.0,1247000.0,399000.0,60,No history,0.0,0,Moderate,0
+34,Salaried,1.3,1245000.0,248000.0,24,Good,0.0,0,High,0
+48,Salaried,0.4,518000.0,155000.0,36,Excellent,2900.0,2,Minimal,0
+51,Salaried,2.4,947000.0,515000.0,60,Fair,0.0,0,Moderate,0
+33,Salaried,0.2,870000.0,437000.0,36,Fair,0.0,0,Moderate,0
+42,Salaried,7.3,277000.0,261000.0,36,Good,3500.0,3,Minimal,1
+46,Salaried,1.3,923000.0,146000.0,120,Poor,6700.0,1,High,0
+31,Salaried,,655000.0,269000.0,24,Fair,3000.0,2,Low,0
+42,Salaried,2.6,1377000.0,844000.0,60,Excellent,0.0,0,High,0
+38,Self-employed,8.5,1546000.0,392000.0,24,Good,0.0,0,High,0
+32,Salaried,,481000.0,268000.0,84,Fair,6600.0,1,Minimal,0
+33,Salaried,12.2,522000.0,190000.0,36,No history,11300.0,3,Moderate,0
+39,Self-employed,21.0,916000.0,208000.0,84,Fair,7200.0,1,Moderate,0
+38,Self-employed,13.0,1118000.0,1099000.0,60,Good,3200.0,1,Moderate,0
+32,Salaried,7.8,559000.0,108000.0,84,Excellent,3400.0,3,Minimal,0
+33,Salaried,2.5,628000.0,571000.0,48,No history,4500.0,1,Moderate,0
+50,Retired,10.1,506000.0,183000.0,24,Poor,0.0,0,High,0
+40,Salaried,3.5,856000.0,220000.0,36,Good,0.0,0,Moderate,0
+48,Self-employed,7.3,1412000.0,377000.0,120,Good,0.0,0,High,0
+51,Salaried,3.4,771000.0,227000.0,24,Poor,4600.0,1,Low,0
+44,Self-employed,26.0,500000.0,137000.0,48,Fair,4400.0,1,High,0
+63,Retired,25.0,145000.0,82000.0,48,Good,2300.0,3,Minimal,0
+29,Salaried,10.8,1140000.0,161000.0,36,Good,6500.0,1,Moderate,0
+47,Salaried,0.3,543000.0,577000.0,36,No history,14500.0,2,Minimal,0
+35,Salaried,0.8,541000.0,442000.0,36,Good,12300.0,3,Moderate,0
+58,Salaried,19.3,661000.0,773000.0,24,Excellent,0.0,0,Low,0
+57,Salaried,3.7,280000.0,70000.0,24,Excellent,2800.0,1,Minimal,0
+18,Salaried,0.0,524000.0,55000.0,12,No history,0.0,0,Low,0
+27,Salaried,0.1,151000.0,48000.0,60,Fair,2100.0,2,Low,0
+45,Salaried,1.5,528000.0,225000.0,84,Good,0.0,0,Moderate,0
+47,Salaried,0.5,396000.0,229000.0,24,Fair,1500.0,1,Moderate,0
+46,Self-employed,0.4,1931000.0,655000.0,12,Good,9900.0,1,Minimal,0
+37,Salaried,4.2,873000.0,393000.0,36,Poor,6100.0,1,Low,1
+43,Self-employed,4.1,632000.0,331000.0,24,Good,0.0,0,Low,0
+45,Self-employed,0.3,752000.0,131000.0,36,No history,0.0,0,Moderate,0
+37,Self-employed,2.6,1058000.0,1625000.0,24,Poor,6800.0,1,Minimal,1
+49,Salaried,0.5,428000.0,98000.0,48,Good,8100.0,2,Moderate,0
+18,Salaried,0.0,572000.0,322000.0,60,No history,7800.0,1,Low,0
+45,Salaried,11.1,593000.0,568000.0,84,Good,0.0,0,High,0
+27,Unemployed,0.0,660000.0,189000.0,60,Good,0.0,0,Minimal,0
+49,Salaried,1.9,691000.0,329000.0,60,Good,5900.0,1,Low,1
+35,Salaried,6.7,230000.0,316000.0,120,Excellent,1000.0,1,Minimal,0
+28,Unemployed,1.6,259000.0,103000.0,36,Good,0.0,0,Minimal,0
+42,Salaried,1.6,2842000.0,2665000.0,24,Excellent,55800.0,3,Moderate,0
+28,Self-employed,0.6,401000.0,230000.0,24,Excellent,3000.0,2,Minimal,0
+28,Salaried,10.0,5093000.0,2810000.0,36,Excellent,0.0,0,High,0
+21,Self-employed,3.0,680000.0,516000.0,60,Good,27200.0,4,Moderate,1
+38,Salaried,20.0,1374000.0,562000.0,60,Fair,0.0,0,Moderate,0
+43,Salaried,2.1,483000.0,201000.0,24,Fair,1800.0,1,Minimal,0
+49,Salaried,18.8,664000.0,590000.0,48,Fair,0.0,0,Moderate,0
+36,Self-employed,17.9,402000.0,227000.0,12,Good,600.0,2,Minimal,0
+50,Salaried,1.8,365000.0,240000.0,48,Good,0.0,0,Minimal,0
+38,Self-employed,5.8,215000.0,47000.0,84,Excellent,0.0,0,Minimal,0
+37,Salaried,13.1,1404000.0,676000.0,36,No history,0.0,0,Moderate,0
+44,Self-employed,9.6,391000.0,409000.0,48,Excellent,2700.0,3,Low,0
+50,Retired,32.0,481000.0,411000.0,48,Fair,0.0,0,Low,0
+34,Salaried,2.3,802000.0,478000.0,48,Good,13600.0,2,Moderate,0
+35,Unemployed,0.9,114000.0,39000.0,24,Excellent,200.0,1,Minimal,1
+36,Self-employed,2.7,720000.0,231000.0,36,Poor,4600.0,1,High,0
+39,Self-employed,1.9,659000.0,418000.0,12,Good,0.0,0,Moderate,1
+28,Salaried,0.3,493000.0,591000.0,36,Fair,4200.0,2,Low,0
+49,Salaried,1.2,677000.0,332000.0,12,Fair,9900.0,2,High,1
+34,Self-employed,0.5,706000.0,786000.0,120,Good,2000.0,1,Minimal,1
+43,Unemployed,0.5,100000.0,39000.0,36,Good,700.0,1,Minimal,1
+29,Self-employed,8.4,355000.0,369000.0,24,Excellent,3600.0,1,Minimal,0
+42,Salaried,3.9,418000.0,104000.0,84,Poor,0.0,0,Minimal,1
+42,Salaried,6.5,741000.0,399000.0,36,Good,1900.0,1,Moderate,0
+33,Salaried,1.1,1437000.0,343000.0,36,Poor,2200.0,1,High,0
+60,Retired,34.4,896000.0,656000.0,84,Poor,0.0,0,Low,0
+42,Self-employed,0.5,819000.0,567000.0,48,Good,3400.0,1,High,0
+58,Salaried,17.7,1307000.0,337000.0,36,Fair,15300.0,2,Moderate,1
+49,Self-employed,5.5,771000.0,227000.0,60,Good,6500.0,2,Low,0
+31,Salaried,2.7,1247000.0,446000.0,36,Good,10800.0,1,Moderate,0
+34,Self-employed,7.2,786000.0,143000.0,24,Good,0.0,0,Minimal,1
+43,Self-employed,2.7,874000.0,229000.0,60,No history,4100.0,1,Moderate,0
+39,Salaried,2.9,568000.0,155000.0,36,Fair,1600.0,1,Minimal,0
+39,Salaried,5.2,680000.0,539000.0,120,Poor,3400.0,1,Low,0
+35,Salaried,2.6,1954000.0,2289000.0,48,Good,5800.0,1,High,0
+18,Salaried,0.0,329000.0,118000.0,84,Good,3300.0,1,Low,0
+36,Salaried,2.4,665000.0,263000.0,12,Excellent,0.0,0,Low,0
+18,Salaried,0.0,464000.0,254000.0,12,Fair,2100.0,1,Moderate,1
+42,Salaried,1.3,1133000.0,385000.0,36,Good,24100.0,2,Low,0
+30,Salaried,2.3,1859000.0,740000.0,60,Good,0.0,0,High,0
+30,Salaried,12.0,608000.0,500000.0,36,Good,26500.0,5,Low,0
+36,Self-employed,2.6,145000.0,80000.0,48,Fair,1200.0,2,Minimal,0
+41,Salaried,3.8,954000.0,431000.0,36,Fair,7400.0,1,Low,1
+22,Salaried,4.0,956000.0,314000.0,36,Poor,30200.0,3,Low,0
+19,Unemployed,0.2,100000.0,124000.0,36,No history,,1,Minimal,1
+26,Student,0.2,113000.0,36000.0,36,Good,100.0,1,Minimal,0
+18,Salaried,0.0,624000.0,322000.0,12,No history,4100.0,2,Low,1
+27,Salaried,4.0,181000.0,44000.0,48,,0.0,0,Minimal,0
+55,Unemployed,0.6,239000.0,78000.0,36,Fair,2800.0,2,Minimal,0
+26,Salaried,8.0,898000.0,455000.0,84,Good,8200.0,4,Moderate,0
+45,Self-employed,1.0,787000.0,291000.0,48,Fair,18300.0,3,Low,1
+23,Salaried,0.2,355000.0,239000.0,24,Fair,1200.0,1,Moderate,0
+41,Salaried,7.7,465000.0,232000.0,36,,0.0,0,Minimal,0
+34,Salaried,3.2,466000.0,91000.0,24,Good,2900.0,1,Low,0
+37,Salaried,0.7,856000.0,91000.0,60,Fair,0.0,0,Moderate,0
+44,Salaried,26.0,443000.0,403000.0,24,No history,0.0,0,Low,0
+57,Retired,21.4,893000.0,292000.0,48,Good,0.0,0,Low,0
+40,Self-employed,6.2,895000.0,1115000.0,36,Good,2800.0,1,Minimal,1
+39,Self-employed,14.6,225000.0,108000.0,36,Good,0.0,0,Low,0
+27,Salaried,9.0,1840000.0,534000.0,84,Poor,7300.0,1,High,1
+44,Salaried,0.6,712000.0,488000.0,36,Excellent,,0,Moderate,0
+35,Salaried,1.8,481000.0,192000.0,36,Good,4400.0,1,Low,0
+47,Self-employed,2.5,737000.0,354000.0,24,Excellent,7700.0,1,High,1
+38,Self-employed,1.4,243000.0,63000.0,36,Good,0.0,0,Low,0
+57,Unemployed,0.6,181000.0,131000.0,24,Fair,300.0,2,Minimal,0
+18,Salaried,0.0,159000.0,154000.0,48,No history,300.0,1,Minimal,0
+35,Salaried,1.6,366000.0,124000.0,60,Fair,0.0,0,Low,0
+48,Self-employed,2.6,1507000.0,2287000.0,48,Good,11100.0,1,Moderate,0
+34,Salaried,6.9,1418000.0,467000.0,60,Good,0.0,0,High,0
+29,Salaried,9.5,582000.0,326000.0,60,Good,400.0,1,Minimal,0
+35,Salaried,0.0,372000.0,61000.0,48,No history,3900.0,3,Minimal,1
+23,Salaried,5.0,1154000.0,158000.0,24,No history,12000.0,2,High,0
+39,Salaried,1.5,636000.0,1186000.0,48,Good,4200.0,1,Low,1
+65,Retired,22.3,437000.0,525000.0,12,Excellent,3300.0,1,Low,1
+51,Salaried,1.3,934000.0,938000.0,36,Excellent,3500.0,1,Low,1
+26,Salaried,8.0,377000.0,60000.0,24,Good,2100.0,1,Moderate,0
+28,Salaried,7.7,1093000.0,603000.0,60,Excellent,,1,Moderate,0
+34,Self-employed,4.6,211000.0,132000.0,48,Fair,3500.0,3,Moderate,1
+49,Salaried,2.9,1530000.0,768000.0,36,Fair,13800.0,1,High,0
+29,Student,1.8,100000.0,58000.0,48,Good,0.0,0,Minimal,1
+30,Salaried,12.0,504000.0,132000.0,60,Excellent,8300.0,2,Minimal,0
+48,Salaried,5.6,464000.0,199000.0,36,No history,1500.0,1,Minimal,0
+48,Salaried,3.4,1010000.0,230000.0,24,Good,8500.0,2,High,0
+34,Self-employed,4.2,1079000.0,410000.0,24,Good,5800.0,1,Low,0
+26,Salaried,2.5,810000.0,491000.0,84,No history,0.0,0,Minimal,0
+21,Salaried,3.0,904000.0,259000.0,12,No history,13800.0,3,Moderate,0
+30,Salaried,1.3,852000.0,339000.0,24,Fair,0.0,0,High,0
+18,Salaried,0.0,617000.0,222000.0,60,Good,0.0,0,Low,0
+46,Salaried,12.6,242000.0,116000.0,12,Poor,1300.0,1,Minimal,1
+31,Salaried,11.7,192000.0,166000.0,24,Fair,2200.0,3,Minimal,1
+43,Self-employed,1.6,184000.0,102000.0,36,Poor,700.0,1,Minimal,1
+59,Salaried,11.3,696000.0,428000.0,24,,0.0,0,Moderate,0
+51,Salaried,0.1,564000.0,105000.0,12,Fair,0.0,0,High,0
+25,Student,0.1,119000.0,45000.0,60,Poor,4400.0,3,Minimal,1
+48,Self-employed,0.3,769000.0,622000.0,24,No history,0.0,0,Low,0
+51,Retired,17.9,331000.0,90000.0,84,Good,1500.0,2,Minimal,0
+30,Self-employed,2.9,391000.0,140000.0,12,Fair,1600.0,1,Minimal,1
+28,Unemployed,4.3,100000.0,25000.0,24,Poor,300.0,1,,0
+37,Salaried,4.4,226000.0,256000.0,48,Poor,2400.0,3,Minimal,1
+20,Salaried,2.0,1314000.0,466000.0,12,No history,18700.0,1,High,0
+54,Unemployed,2.4,276000.0,82000.0,36,Good,1200.0,2,Minimal,0
+18,Salaried,0.0,295000.0,209000.0,36,No history,1300.0,5,Minimal,0
+26,Unemployed,0.9,138000.0,134000.0,48,Good,300.0,1,Low,1
+35,Salaried,2.0,842000.0,552000.0,84,Good,9400.0,3,Minimal,0
+36,Salaried,4.2,1667000.0,1499000.0,36,Good,33700.0,2,High,0
+40,Salaried,14.0,517000.0,282000.0,84,Poor,0.0,0,Low,1
+41,Salaried,2.8,728000.0,318000.0,24,Excellent,8600.0,3,Moderate,0
+36,Salaried,3.3,1285000.0,459000.0,48,Excellent,0.0,0,Moderate,0
+51,Salaried,0.1,236000.0,81000.0,36,Excellent,0.0,0,Minimal,0
+18,Salaried,0.0,420000.0,135000.0,60,No history,0.0,0,Low,0
+38,Unemployed,0.7,158000.0,95000.0,48,Good,0.0,0,Low,1
+30,Salaried,5.3,445000.0,196000.0,84,Excellent,7600.0,2,Minimal,0
+39,Salaried,12.9,2431000.0,1222000.0,24,Excellent,0.0,0,High,0
+40,Salaried,1.7,1071000.0,754000.0,24,Good,13300.0,1,Moderate,0
+28,Salaried,10.0,788000.0,361000.0,48,Fair,0.0,0,Low,0
+31,Salaried,5.6,389000.0,76000.0,48,Fair,0.0,0,Low,0
+47,Salaried,0.1,1053000.0,299000.0,36,Good,0.0,0,Moderate,0
+42,Salaried,1.6,934000.0,215000.0,60,No history,0.0,0,Moderate,0
+31,Salaried,9.9,523000.0,72000.0,36,Excellent,2500.0,2,Moderate,0
+60,Salaried,0.8,502000.0,255000.0,84,Poor,17600.0,5,,1
+63,Retired,26.2,165000.0,36000.0,84,Excellent,600.0,1,Minimal,0
+22,Salaried,1.9,623000.0,129000.0,12,No history,2400.0,1,Low,1
+41,Salaried,23.0,1261000.0,297000.0,48,Good,0.0,0,Moderate,0
+66,Retired,33.6,681000.0,570000.0,84,Fair,2400.0,1,Low,1
+47,Self-employed,3.1,965000.0,374000.0,12,Fair,8500.0,1,High,0
+40,Salaried,9.1,1119000.0,1016000.0,60,Poor,1900.0,2,Low,0
+36,Salaried,6.0,483000.0,216000.0,48,Good,13300.0,3,High,0
+32,Unemployed,1.4,124000.0,44000.0,36,Excellent,800.0,1,Minimal,0
+36,Salaried,1.6,1295000.0,887000.0,24,Poor,7400.0,1,Minimal,1
+32,Unemployed,0.0,207000.0,145000.0,60,Fair,4000.0,5,Minimal,1
+46,Salaried,15.3,466000.0,238000.0,24,Good,0.0,0,Minimal,0
+34,Salaried,4.7,891000.0,216000.0,24,Good,0.0,0,High,0
+33,Salaried,6.0,1090000.0,384000.0,36,Good,12700.0,1,High,1
+25,Salaried,7.0,1025000.0,226000.0,120,No history,8800.0,1,Low,0
+37,Salaried,5.0,712000.0,285000.0,36,Excellent,900.0,1,Low,0
+28,Salaried,0.0,474000.0,239000.0,24,Fair,900.0,1,Minimal,0
+36,Salaried,1.2,812000.0,1008000.0,36,Poor,1600.0,1,High,0
+49,Salaried,17.0,1974000.0,2341000.0,60,Excellent,6100.0,1,High,0
+42,Salaried,9.5,760000.0,559000.0,48,Fair,4700.0,2,Moderate,0
+44,Salaried,14.6,498000.0,439000.0,60,Poor,0.0,0,Low,0
+42,Salaried,14.4,886000.0,487000.0,60,Good,7500.0,3,Moderate,1
+39,Unemployed,0.1,100000.0,287000.0,36,Good,300.0,1,Minimal,1
+37,Salaried,15.9,842000.0,1076000.0,36,Good,0.0,0,Low,1
+35,Self-employed,2.4,577000.0,1524000.0,84,No history,1700.0,1,Low,1
+46,Salaried,5.3,1162000.0,705000.0,36,No history,3600.0,1,High,0
+26,Self-employed,5.1,746000.0,462000.0,36,No history,3900.0,1,Minimal,0
+53,Salaried,7.9,1255000.0,1177000.0,60,Good,0.0,0,Moderate,0
+38,Salaried,9.5,2609000.0,1396000.0,48,Poor,11900.0,1,Moderate,0
+30,Salaried,0.8,567000.0,328000.0,84,Good,,0,Minimal,1
+33,Salaried,7.8,425000.0,106000.0,12,Fair,3800.0,2,Minimal,0
+31,Salaried,13.0,936000.0,816000.0,48,Fair,0.0,0,Moderate,0
+40,Salaried,12.8,683000.0,353000.0,36,Fair,17100.0,2,Moderate,0
+30,Salaried,4.2,719000.0,576000.0,36,Good,0.0,0,Low,0
+51,Salaried,14.6,516000.0,212000.0,36,,0.0,0,Minimal,0
+29,Salaried,3.1,902000.0,135000.0,36,Excellent,8600.0,1,Low,0
+18,Salaried,0.0,662000.0,434000.0,60,Poor,1300.0,2,Low,1
+30,Self-employed,2.6,199000.0,201000.0,36,Good,1700.0,1,Minimal,1
+18,Salaried,0.0,556000.0,114000.0,24,No history,0.0,0,Low,0
+38,Self-employed,4.5,845000.0,213000.0,60,Good,800.0,1,Moderate,0
+50,Salaried,5.8,1322000.0,514000.0,60,Fair,45400.0,4,High,0
+45,Salaried,4.3,477000.0,192000.0,36,No history,3800.0,2,Minimal,1
+23,Salaried,5.0,422000.0,66000.0,24,Fair,0.0,0,Low,0
+30,Salaried,12.0,1375000.0,2034000.0,60,Poor,0.0,0,High,0
+58,Unemployed,0.6,113000.0,103000.0,60,No history,600.0,1,Minimal,1
+42,Salaried,10.7,747000.0,237000.0,60,Good,4800.0,1,Moderate,0
+38,Salaried,16.4,970000.0,141000.0,12,Good,0.0,0,Low,0
+50,Salaried,10.0,1067000.0,638000.0,24,Fair,7800.0,1,High,0
+65,Retired,11.1,355000.0,609000.0,120,Fair,5400.0,1,Minimal,0
+52,Retired,23.2,202000.0,164000.0,48,Good,1200.0,1,Minimal,0
+40,Salaried,1.5,1150000.0,1151000.0,24,Good,3000.0,1,Low,0
+42,Salaried,1.7,504000.0,129000.0,12,Good,1600.0,1,Low,0
+45,Salaried,17.1,552000.0,303000.0,36,Poor,0.0,0,Minimal,0
+31,Self-employed,2.5,2155000.0,384000.0,36,Good,11100.0,1,Moderate,0
+26,Salaried,6.3,1116000.0,1908000.0,24,Poor,6700.0,2,High,1
+39,Unemployed,1.6,100000.0,68000.0,48,Good,1000.0,2,Minimal,1
+28,Student,,100000.0,20000.0,24,Poor,1000.0,1,Minimal,1
+37,Salaried,19.0,657000.0,93000.0,120,Fair,3400.0,1,Low,0
+39,Self-employed,11.9,486000.0,314000.0,24,No history,2700.0,2,Low,0
+64,Retired,33.2,127000.0,66000.0,84,Good,1600.0,2,Minimal,0
+29,Salaried,4.6,1051000.0,406000.0,36,Poor,6500.0,1,Low,0
+37,Salaried,4.2,1031000.0,727000.0,36,Good,4600.0,1,Moderate,0
+36,Salaried,6.1,775000.0,1350000.0,60,Good,0.0,0,Moderate,0
+43,Salaried,1.9,514000.0,308000.0,36,Excellent,5900.0,2,High,0
+50,Salaried,3.6,743000.0,109000.0,24,Good,5100.0,2,High,0
+33,Salaried,9.4,1000000.0,426000.0,84,Fair,1700.0,2,High,0
+29,Self-employed,11.0,408000.0,82000.0,48,Poor,7800.0,2,Low,0
+20,Salaried,2.0,536000.0,150000.0,48,Good,5300.0,2,Minimal,1
+28,Salaried,10.0,507000.0,296000.0,36,Good,5900.0,3,Minimal,1
+44,Self-employed,3.7,1029000.0,435000.0,60,Excellent,7000.0,1,Low,0
+39,Self-employed,6.1,821000.0,194000.0,48,Good,0.0,0,Moderate,0
+27,Self-employed,9.0,346000.0,160000.0,12,Excellent,5000.0,3,Low,0
+34,Self-employed,0.1,469000.0,130000.0,84,Good,3100.0,1,Low,0
+38,Self-employed,1.7,1857000.0,1234000.0,48,No history,15100.0,1,High,0
+44,Salaried,0.0,365000.0,147000.0,24,Good,0.0,0,Low,0
+31,Self-employed,0.7,731000.0,444000.0,12,Good,0.0,0,Low,0
+35,Salaried,0.7,446000.0,176000.0,12,Fair,1900.0,1,Minimal,1
+18,Salaried,,1292000.0,988000.0,24,No history,22000.0,2,High,0
+25,Self-employed,3.1,662000.0,285000.0,24,Fair,1100.0,1,Low,0
+56,Salaried,5.1,519000.0,242000.0,48,Poor,3900.0,3,Moderate,1
+18,Salaried,0.0,324000.0,105000.0,24,Good,5700.0,3,Minimal,0
+34,Salaried,7.8,594000.0,306000.0,60,Good,0.0,0,Low,0
+40,Salaried,20.3,1220000.0,181000.0,48,Good,0.0,0,Moderate,0
+34,Salaried,4.6,973000.0,2586000.0,36,No history,15100.0,2,High,1
+29,Self-employed,11.0,347000.0,105000.0,36,Fair,2000.0,1,Minimal,1
+37,Salaried,0.1,1543000.0,773000.0,24,No history,15000.0,1,Minimal,0
+38,Salaried,20.0,661000.0,228000.0,48,Good,0.0,0,Minimal,0
+37,Salaried,6.9,371000.0,127000.0,24,Good,1100.0,1,Minimal,0
+18,Self-employed,0.0,715000.0,436000.0,36,No history,1700.0,1,Low,1
+36,Salaried,1.4,450000.0,151000.0,36,Fair,0.0,0,Minimal,0
+29,Salaried,11.0,505000.0,179000.0,48,Good,15000.0,4,Moderate,1
+32,Self-employed,2.8,477000.0,91000.0,36,Excellent,5400.0,2,Low,0
+40,Unemployed,0.5,151000.0,39000.0,60,No history,0.0,0,Low,1
+45,Self-employed,4.5,522000.0,114000.0,36,Good,4200.0,1,Moderate,0
+48,Salaried,5.1,251000.0,379000.0,84,Fair,300.0,1,Low,1
+33,Salaried,1.6,865000.0,170000.0,24,Fair,7800.0,1,High,0
+48,Self-employed,10.9,547000.0,128000.0,48,Poor,7300.0,2,Minimal,0
+51,Retired,14.6,716000.0,380000.0,36,Poor,0.0,0,Moderate,1
+51,Salaried,3.6,889000.0,1053000.0,36,Good,4000.0,1,Moderate,1
+53,Salaried,0.6,904000.0,141000.0,24,Good,0.0,0,High,0
+36,Self-employed,1.9,750000.0,128000.0,36,Excellent,0.0,0,Low,0
+36,Salaried,18.0,1560000.0,792000.0,24,Fair,0.0,0,High,0
+47,Salaried,5.0,551000.0,321000.0,48,Good,2300.0,2,Minimal,0
+23,Self-employed,5.0,396000.0,74000.0,60,Excellent,10000.0,2,Low,0
+40,Salaried,9.6,843000.0,122000.0,60,Excellent,11000.0,2,High,0
+32,Salaried,2.9,138000.0,35000.0,84,Good,0.0,0,Low,0
+34,Salaried,0.0,512000.0,389000.0,36,Excellent,600.0,1,Minimal,0
+19,Student,1.0,144000.0,65000.0,48,Excellent,0.0,0,Low,0
+28,Salaried,1.2,504000.0,382000.0,120,Good,1900.0,1,Minimal,0
+38,Salaried,5.2,1358000.0,592000.0,36,Good,5900.0,1,High,0
+48,Salaried,2.0,960000.0,439000.0,36,Good,0.0,0,Low,0
+49,Salaried,4.4,703000.0,489000.0,48,Excellent,22200.0,2,Low,0
+37,Salaried,0.2,504000.0,218000.0,12,Fair,0.0,0,Minimal,0
+36,Salaried,1.9,1199000.0,653000.0,84,Good,4600.0,1,Moderate,0
+29,Salaried,0.7,432000.0,112000.0,36,Good,2000.0,1,Minimal,0
+42,Salaried,7.2,534000.0,169000.0,60,Good,3100.0,3,Moderate,0
+35,Salaried,7.0,1033000.0,654000.0,24,Poor,0.0,0,High,0
+45,Unemployed,3.0,228000.0,91000.0,36,Excellent,1600.0,3,Low,0
+57,Salaried,0.5,2016000.0,579000.0,48,Good,14900.0,2,High,1
+38,Salaried,10.0,614000.0,439000.0,60,Good,0.0,0,,0
+22,Salaried,4.0,225000.0,150000.0,48,Fair,0.0,0,Minimal,1
+29,Student,3.6,190000.0,88000.0,48,Good,1600.0,1,Minimal,0
+22,Salaried,1.5,1308000.0,372000.0,84,No history,6000.0,1,Low,1
+25,Self-employed,4.7,631000.0,527000.0,24,Fair,0.0,0,Minimal,1
+52,Salaried,1.5,1552000.0,3667000.0,36,Fair,3800.0,1,High,1
+40,Salaried,8.8,1887000.0,516000.0,84,Excellent,0.0,0,Moderate,0
+21,Salaried,3.0,445000.0,76000.0,36,Excellent,5800.0,3,Low,0
+45,Self-employed,3.0,519000.0,146000.0,48,Fair,0.0,0,Minimal,0
+52,Salaried,11.8,346000.0,88000.0,36,Poor,2300.0,1,Moderate,0
+34,Salaried,,867000.0,178000.0,120,Poor,0.0,0,High,0
+31,Salaried,1.3,960000.0,207000.0,48,No history,8100.0,1,Moderate,0
+34,Salaried,2.6,912000.0,737000.0,60,Poor,4400.0,2,High,1
+41,Salaried,9.3,342000.0,278000.0,12,,2000.0,2,Low,1
+45,Self-employed,2.1,438000.0,534000.0,36,Fair,,2,Moderate,1
+51,Self-employed,2.3,300000.0,227000.0,60,Good,,1,Minimal,1
+51,Salaried,1.8,257000.0,88000.0,24,No history,600.0,1,Minimal,1
+51,Salaried,0.8,296000.0,279000.0,60,No history,0.0,0,Low,1
+53,Salaried,7.0,275000.0,86000.0,84,Fair,0.0,0,Low,0
+45,Salaried,0.2,569000.0,211000.0,60,Good,5500.0,2,Moderate,0
+21,Salaried,1.1,809000.0,176000.0,60,Fair,0.0,0,High,0
+37,Salaried,2.6,921000.0,951000.0,24,Fair,6300.0,1,Moderate,1
+41,Self-employed,7.6,703000.0,630000.0,24,Poor,12300.0,3,Low,1
+34,Salaried,4.0,447000.0,154000.0,84,Fair,4200.0,1,Low,0
+48,Salaried,2.2,639000.0,243000.0,36,Poor,8400.0,1,Minimal,1
+34,Self-employed,3.2,942000.0,448000.0,84,Poor,24200.0,4,Moderate,0
+28,Salaried,10.0,585000.0,310000.0,48,Fair,7800.0,1,Moderate,0
+54,Self-employed,8.7,740000.0,595000.0,84,Excellent,2600.0,2,Low,0
+45,Salaried,18.0,624000.0,303000.0,12,Fair,4000.0,2,High,1
+40,Salaried,0.9,471000.0,284000.0,60,Good,0.0,0,Minimal,0
+48,Salaried,3.8,665000.0,116000.0,60,Poor,6200.0,1,Minimal,0
+50,Salaried,3.6,346000.0,132000.0,48,Excellent,2300.0,1,Low,0
+42,Salaried,5.7,1206000.0,175000.0,24,Good,6000.0,2,Moderate,0
+18,Student,0.0,100000.0,148000.0,24,No history,4700.0,4,Minimal,1
+31,Salaried,12.1,915000.0,1051000.0,84,Good,4400.0,1,Low,0
+33,Salaried,8.0,314000.0,232000.0,36,No history,2100.0,1,Low,0
+27,Self-employed,9.0,1693000.0,1617000.0,60,Poor,1700.0,1,High,1
+40,Self-employed,1.0,1090000.0,1860000.0,120,Poor,16700.0,2,High,1
+51,Salaried,13.4,450000.0,384000.0,24,Poor,9100.0,3,Low,1
+33,Salaried,15.0,560000.0,92000.0,12,Excellent,0.0,0,Minimal,0
+26,Salaried,1.8,337000.0,137000.0,12,Fair,7100.0,3,Minimal,1
+60,Salaried,1.5,617000.0,62000.0,36,Fair,11000.0,3,Moderate,0
+33,Salaried,6.1,841000.0,230000.0,60,Fair,34000.0,4,High,1
+24,Salaried,0.3,2679000.0,553000.0,60,Good,0.0,0,High,0
+41,Self-employed,12.9,343000.0,158000.0,48,Good,3500.0,1,Minimal,1
+43,Salaried,1.5,1287000.0,768000.0,12,Fair,0.0,0,High,0
+30,Salaried,5.8,478000.0,121000.0,24,Good,13800.0,2,Minimal,1
+47,Salaried,2.3,751000.0,289000.0,24,Good,0.0,0,Low,0
+33,Self-employed,12.9,1224000.0,679000.0,24,Good,0.0,0,Low,0
+28,Salaried,10.0,939000.0,392000.0,24,Excellent,0.0,0,Minimal,1
+40,Salaried,6.6,850000.0,350000.0,12,,0.0,0,High,1
+46,Salaried,2.3,575000.0,56000.0,36,Good,4700.0,1,Moderate,0
+31,Student,0.3,125000.0,43000.0,36,Good,2300.0,3,Minimal,0
+42,Unemployed,1.0,173000.0,134000.0,36,No history,2900.0,3,Minimal,1
+37,Self-employed,19.0,1546000.0,845000.0,24,Poor,4000.0,1,High,0
+69,Retired,15.9,159000.0,28000.0,60,Good,800.0,1,Minimal,0
+30,Salaried,12.0,532000.0,206000.0,36,Poor,1700.0,1,Low,1
+53,Self-employed,7.7,351000.0,193000.0,24,Poor,1400.0,2,Minimal,1
+37,Unemployed,2.4,100000.0,25000.0,36,No history,500.0,1,Minimal,1
+37,Salaried,0.1,400000.0,286000.0,24,Fair,1700.0,1,Minimal,1
+46,Salaried,3.7,1212000.0,332000.0,36,Fair,21200.0,2,High,0
+48,Salaried,9.8,2319000.0,863000.0,36,Fair,0.0,0,Moderate,0
+52,Salaried,0.8,1362000.0,586000.0,24,Excellent,23500.0,2,High,0
+42,Salaried,0.9,324000.0,636000.0,48,Fair,10500.0,4,Low,1
+31,Salaried,13.0,740000.0,277000.0,24,Excellent,0.0,0,Moderate,0
+32,Salaried,14.0,377000.0,120000.0,84,Fair,2200.0,1,Low,0
+44,Salaried,2.8,830000.0,610000.0,84,Fair,1800.0,1,Moderate,0
+44,Salaried,2.0,1314000.0,446000.0,36,Good,5000.0,1,High,0
+53,Salaried,10.2,965000.0,505000.0,60,Excellent,2700.0,1,Low,0
+43,Self-employed,5.9,1142000.0,122000.0,24,Good,0.0,0,Minimal,0
+50,Self-employed,4.2,632000.0,354000.0,36,Excellent,2000.0,2,Minimal,0
+55,Unemployed,0.8,100000.0,46000.0,84,Good,500.0,2,Low,0
+40,Salaried,4.8,214000.0,43000.0,36,Fair,2000.0,1,Low,1
+22,Student,0.3,119000.0,133000.0,60,Excellent,300.0,1,Minimal,0
+25,Salaried,7.0,930000.0,367000.0,60,No history,6900.0,3,Moderate,0
+22,Self-employed,4.0,1406000.0,571000.0,60,Poor,9400.0,1,Moderate,0
+56,Retired,21.5,309000.0,61000.0,36,Good,3900.0,2,Minimal,0
+29,Salaried,9.6,718000.0,115000.0,36,Poor,600.0,1,Low,1
+52,Salaried,0.2,727000.0,232000.0,12,Poor,1100.0,1,Moderate,0
+44,Self-employed,0.4,1207000.0,207000.0,84,Fair,15000.0,2,Moderate,1
+57,Salaried,1.9,615000.0,390000.0,60,Good,0.0,0,Low,0
+49,Salaried,,388000.0,315000.0,12,Good,11000.0,2,Minimal,1
+37,Salaried,19.0,1377000.0,420000.0,60,Good,3300.0,2,High,0
+36,Salaried,3.0,816000.0,132000.0,36,Poor,13800.0,2,Low,0
+39,Self-employed,2.1,835000.0,298000.0,84,Fair,0.0,0,Moderate,0
+40,Unemployed,0.1,100000.0,23000.0,24,No history,400.0,1,Minimal,0
+32,Unemployed,0.9,158000.0,81000.0,12,Fair,4300.0,3,Minimal,1
+38,Salaried,7.7,256000.0,133000.0,84,Excellent,2500.0,1,Low,0
+56,Salaried,6.7,215000.0,75000.0,84,Good,200.0,1,Minimal,0
+19,Salaried,1.0,554000.0,268000.0,36,Excellent,3900.0,1,Minimal,0
+41,Salaried,4.3,512000.0,464000.0,84,Good,1900.0,1,Minimal,0
+28,Salaried,0.7,871000.0,1214000.0,12,Fair,0.0,0,Minimal,1
+40,Self-employed,0.7,1499000.0,492000.0,24,Fair,26100.0,2,Low,0
+47,Self-employed,4.5,675000.0,497000.0,120,Fair,6800.0,1,Moderate,0
+37,Salaried,3.9,1791000.0,706000.0,84,Good,23100.0,2,Low,0
+47,Self-employed,7.5,508000.0,118000.0,60,No history,0.0,0,Moderate,0
+21,Self-employed,3.0,1045000.0,1106000.0,36,Good,14700.0,2,High,1
+50,Self-employed,,336000.0,200000.0,60,Good,0.0,0,Minimal,1
+31,Student,0.5,136000.0,69000.0,12,Good,2600.0,3,Minimal,1
+45,Unemployed,1.1,133000.0,77000.0,36,Good,900.0,2,Minimal,1
+40,Unemployed,1.4,141000.0,58000.0,84,Excellent,0.0,0,Minimal,1
+18,Salaried,0.0,875000.0,203000.0,24,Fair,0.0,0,Low,0
+30,Salaried,2.8,222000.0,324000.0,24,Good,600.0,2,Minimal,1
+40,Salaried,4.7,702000.0,579000.0,36,Excellent,4000.0,1,Low,0
+55,Retired,12.7,224000.0,122000.0,48,Good,300.0,1,Minimal,0
+41,Salaried,3.0,691000.0,595000.0,36,Excellent,11600.0,2,Low,0
+41,Self-employed,12.0,922000.0,978000.0,60,Good,0.0,0,Moderate,0
+22,Salaried,4.0,529000.0,214000.0,84,Excellent,4500.0,2,Moderate,0
+54,Salaried,9.0,554000.0,373000.0,24,Excellent,4200.0,3,High,0
+58,Salaried,6.3,348000.0,130000.0,36,Good,0.0,0,Minimal,1
+38,Salaried,7.9,923000.0,645000.0,60,Excellent,30400.0,3,Moderate,1
+36,Salaried,2.2,439000.0,171000.0,36,Excellent,2800.0,1,Minimal,0
+20,Salaried,2.0,823000.0,1841000.0,60,Fair,900.0,1,High,1
+48,Salaried,2.3,287000.0,105000.0,36,Good,2300.0,3,Low,1
+68,Retired,20.4,815000.0,524000.0,60,Poor,0.0,0,Moderate,1
+46,Salaried,2.9,363000.0,226000.0,60,Good,800.0,1,Minimal,0
+52,Retired,11.8,674000.0,249000.0,60,Fair,20100.0,3,Moderate,0
+44,Salaried,24.7,585000.0,494000.0,84,Poor,16600.0,4,Moderate,1
+27,Salaried,9.0,931000.0,405000.0,36,Excellent,7200.0,2,Moderate,0
+53,Salaried,6.2,615000.0,216000.0,36,Excellent,2300.0,1,Moderate,0
+24,Self-employed,1.3,980000.0,451000.0,60,No history,0.0,0,Minimal,0
+36,Salaried,0.9,635000.0,179000.0,60,No history,,3,Minimal,1
+41,Salaried,2.8,1321000.0,1322000.0,48,Good,5000.0,1,High,0
+48,Self-employed,21.1,1155000.0,797000.0,12,Good,0.0,0,Low,0
+43,Salaried,10.1,1015000.0,884000.0,24,Fair,0.0,0,Low,0
+42,Salaried,10.3,1776000.0,339000.0,36,Excellent,17600.0,2,High,0
+30,Salaried,2.6,434000.0,238000.0,60,Fair,2300.0,2,Minimal,1
+24,Self-employed,6.0,1456000.0,406000.0,84,Fair,0.0,0,Moderate,0
+39,Salaried,0.3,656000.0,319000.0,120,No history,4100.0,1,High,0
+30,Salaried,12.0,305000.0,321000.0,36,Fair,0.0,0,Minimal,0
+24,Salaried,1.5,834000.0,453000.0,120,No history,1400.0,1,High,0
+24,Salaried,3.6,580000.0,238000.0,36,No history,6700.0,4,High,0
+33,Salaried,12.2,1825000.0,1738000.0,24,Good,24800.0,1,Moderate,0
+18,Salaried,0.0,476000.0,422000.0,84,No history,2000.0,2,Minimal,0
+23,Salaried,1.2,653000.0,998000.0,24,No history,0.0,0,Moderate,0
+20,Self-employed,0.1,753000.0,103000.0,36,No history,1400.0,1,High,0
+40,Salaried,10.9,238000.0,135000.0,60,Good,1300.0,1,Low,1
+42,Salaried,0.2,838000.0,294000.0,48,Excellent,0.0,0,High,0
+60,Retired,33.7,215000.0,56000.0,84,Good,1700.0,2,Minimal,0
+22,Self-employed,4.0,1517000.0,752000.0,48,Excellent,34000.0,2,Moderate,0
+31,Salaried,,1623000.0,351000.0,36,No history,17800.0,1,High,0
+48,Salaried,7.8,674000.0,73000.0,36,Good,8900.0,4,Low,0
+36,Salaried,2.4,263000.0,67000.0,48,Good,300.0,1,Low,0
+34,Salaried,1.5,706000.0,274000.0,48,Fair,0.0,0,High,0
+57,Salaried,11.7,774000.0,1197000.0,36,Fair,0.0,0,Minimal,1
+34,Salaried,0.8,950000.0,273000.0,48,Fair,3000.0,1,High,0
+25,Salaried,3.0,547000.0,118000.0,36,Good,0.0,0,,0
+24,Student,0.3,100000.0,20000.0,60,Fair,0.0,0,Low,1
+42,Salaried,3.6,600000.0,220000.0,36,Good,3500.0,2,Moderate,0
+41,Salaried,1.2,377000.0,148000.0,60,Fair,0.0,0,Moderate,0
+23,Salaried,5.0,1791000.0,907000.0,24,Good,15200.0,2,High,0
+27,Salaried,0.3,423000.0,76000.0,36,No history,10500.0,2,Moderate,0
+44,Salaried,21.7,521000.0,146000.0,36,Good,0.0,0,Moderate,0
+44,Unemployed,0.1,153000.0,20000.0,84,Good,0.0,0,Minimal,0
+31,Self-employed,12.5,368000.0,189000.0,48,Poor,3500.0,1,Minimal,1
+45,Salaried,3.5,505000.0,84000.0,120,Excellent,0.0,0,Low,0
+44,Salaried,2.9,599000.0,46000.0,48,No history,0.0,0,Moderate,0
+18,Self-employed,0.0,500000.0,489000.0,84,No history,9100.0,7,Low,0
+35,Salaried,9.6,597000.0,381000.0,60,Good,0.0,0,Minimal,0
+43,Salaried,2.9,1301000.0,752000.0,84,Good,4100.0,1,Low,1
+32,Self-employed,4.0,875000.0,505000.0,36,Excellent,9300.0,1,Moderate,1
+18,Salaried,0.0,295000.0,69000.0,120,No history,800.0,1,High,0
+35,Self-employed,0.0,517000.0,478000.0,36,Fair,4400.0,2,Low,1
+46,Salaried,3.2,987000.0,230000.0,60,Good,11700.0,1,Moderate,0
+55,Salaried,3.6,451000.0,719000.0,48,Fair,5600.0,1,Low,1
+18,Salaried,0.0,657000.0,350000.0,36,No history,1200.0,1,Moderate,1
+67,Retired,10.3,341000.0,47000.0,24,Fair,500.0,1,Minimal,0
+26,Salaried,5.6,893000.0,723000.0,12,Poor,2800.0,1,Minimal,1
+49,Salaried,1.9,578000.0,959000.0,12,Good,20100.0,4,Minimal,1
+52,Retired,31.6,348000.0,136000.0,48,Fair,400.0,1,,0
+49,Salaried,5.0,406000.0,374000.0,48,Good,5400.0,2,Low,1
+40,Salaried,2.4,787000.0,315000.0,24,Fair,2500.0,1,Low,0
+25,Unemployed,0.7,100000.0,31000.0,12,Poor,400.0,1,Minimal,1
+45,Salaried,2.0,1702000.0,146000.0,12,Poor,12300.0,1,Moderate,1
+30,Student,0.0,124000.0,127000.0,48,No history,0.0,0,Minimal,0
+18,Self-employed,0.0,581000.0,200000.0,60,,9200.0,3,High,0
+69,Retired,33.3,587000.0,346000.0,84,Excellent,6700.0,2,Moderate,0
+46,Self-employed,6.2,667000.0,147000.0,36,Excellent,15600.0,3,Moderate,0
+58,Self-employed,6.5,738000.0,188000.0,60,Excellent,23600.0,4,Low,1
+28,Salaried,4.8,639000.0,608000.0,24,Fair,0.0,0,Minimal,0
+54,Salaried,1.6,424000.0,152000.0,12,Good,700.0,1,Low,0
+55,Salaried,8.5,405000.0,144000.0,48,Poor,2900.0,2,Minimal,0
+55,Salaried,7.2,454000.0,92000.0,36,Excellent,0.0,0,Low,0
+38,Salaried,,1192000.0,629000.0,36,Poor,0.0,0,High,0
+25,Self-employed,0.7,466000.0,356000.0,24,Good,1400.0,1,Low,1
+36,Salaried,0.4,501000.0,171000.0,60,Excellent,1500.0,1,Minimal,0
+18,Salaried,0.0,487000.0,199000.0,84,No history,22000.0,5,Moderate,0
+19,Salaried,1.0,940000.0,196000.0,60,No history,16600.0,2,High,0
+39,Salaried,4.7,2007000.0,2302000.0,24,Excellent,0.0,0,High,0
+27,Student,4.2,100000.0,31000.0,24,Good,1700.0,2,Minimal,1
+36,Self-employed,14.1,1025000.0,427000.0,24,Excellent,7600.0,2,Moderate,0
+37,Salaried,5.3,707000.0,975000.0,120,No history,6400.0,3,Low,0
+59,Salaried,7.9,571000.0,227000.0,36,Good,0.0,0,Minimal,0
+52,Retired,33.6,501000.0,84000.0,24,Good,2600.0,1,Minimal,0
+38,Salaried,6.5,327000.0,83000.0,60,Fair,10800.0,4,Minimal,0
+51,Salaried,9.9,1103000.0,403000.0,24,Poor,7400.0,1,High,0
+29,Salaried,11.0,789000.0,1162000.0,12,No history,8600.0,2,Low,1
+34,Salaried,13.7,407000.0,217000.0,36,Good,0.0,0,Minimal,0
+48,Salaried,15.0,1772000.0,706000.0,12,Good,0.0,0,High,0
+24,Salaried,6.0,1075000.0,852000.0,36,Poor,5000.0,1,High,0
+35,Salaried,1.6,1228000.0,1327000.0,36,Fair,16500.0,2,High,0
+23,Unemployed,2.2,100000.0,28000.0,36,No history,0.0,0,Minimal,0
+39,Self-employed,8.3,613000.0,721000.0,48,Poor,17700.0,4,Moderate,1
+56,Salaried,11.2,520000.0,421000.0,60,No history,4400.0,1,Minimal,0
+30,Self-employed,2.7,963000.0,597000.0,36,Excellent,6900.0,1,High,0
+40,Salaried,10.6,1489000.0,147000.0,24,Fair,17300.0,2,Low,0
+28,Self-employed,2.4,231000.0,121000.0,48,Good,0.0,0,Low,0
+25,Self-employed,5.3,702000.0,807000.0,36,No history,1200.0,1,Moderate,0
+24,Unemployed,0.6,147000.0,57000.0,24,No history,1100.0,1,Minimal,0
+54,Salaried,3.6,1141000.0,2387000.0,120,Good,6000.0,1,Low,1
+64,Unemployed,2.9,158000.0,77000.0,24,Good,200.0,1,Minimal,0
+43,Salaried,6.0,325000.0,77000.0,36,Excellent,0.0,0,Minimal,0
+30,Salaried,12.0,630000.0,430000.0,36,Good,4500.0,1,High,0
+46,Salaried,18.7,416000.0,234000.0,60,,0.0,0,Minimal,0
+34,Salaried,2.1,414000.0,331000.0,48,Excellent,3600.0,1,Minimal,1
+47,Salaried,2.9,662000.0,265000.0,84,Poor,0.0,0,Minimal,0
+41,Salaried,8.9,522000.0,567000.0,24,Good,3000.0,1,Low,0
+41,Salaried,10.5,812000.0,262000.0,60,Good,1100.0,1,Low,0
+45,Self-employed,6.3,298000.0,151000.0,48,Poor,1200.0,1,Low,1
+32,Salaried,4.2,2414000.0,495000.0,24,No history,9300.0,1,Moderate,0
+34,Salaried,0.7,1285000.0,353000.0,24,Good,25000.0,2,Low,0
+19,Salaried,1.0,949000.0,503000.0,60,No history,5900.0,1,Minimal,0
+33,Salaried,10.0,334000.0,101000.0,36,Good,0.0,0,Minimal,0
+22,Student,2.1,100000.0,35000.0,24,No history,200.0,2,Minimal,0
+36,Salaried,1.7,393000.0,159000.0,24,No history,1100.0,2,Minimal,0
+27,Salaried,9.0,600000.0,329000.0,36,Good,6900.0,3,Minimal,0
+39,Salaried,6.1,2337000.0,1793000.0,48,Excellent,0.0,0,High,0
+43,Salaried,0.8,1319000.0,1014000.0,24,Poor,27600.0,2,High,0
+22,Salaried,4.0,486000.0,442000.0,24,No history,2300.0,1,Low,1
+29,Student,0.8,250000.0,133000.0,84,Poor,4800.0,2,Minimal,1
+28,Salaried,10.0,1374000.0,447000.0,24,Good,0.0,0,Moderate,0
+46,Self-employed,11.0,738000.0,121000.0,60,No history,2600.0,1,Low,0
+57,Self-employed,4.3,1363000.0,505000.0,60,Good,0.0,0,Minimal,0
+47,Salaried,8.0,816000.0,225000.0,60,Poor,6900.0,1,Moderate,0
+34,Salaried,2.6,446000.0,63000.0,48,Excellent,0.0,0,Low,0
+54,Salaried,9.3,354000.0,485000.0,36,No history,0.0,0,Minimal,1
+21,Salaried,3.0,603000.0,84000.0,60,No history,7300.0,2,Moderate,0
+54,Salaried,1.0,1111000.0,653000.0,36,,30700.0,2,High,0
+31,Salaried,7.8,316000.0,212000.0,60,Good,9500.0,4,Minimal,0
+18,Self-employed,0.0,266000.0,106000.0,60,No history,1200.0,1,Minimal,1
+67,Salaried,3.5,885000.0,2252000.0,24,Fair,2800.0,1,Moderate,1
+55,Salaried,1.4,138000.0,65000.0,12,Fair,0.0,0,Minimal,0
+27,Salaried,7.5,1881000.0,529000.0,48,Good,2500.0,1,High,0
+40,Self-employed,1.6,523000.0,774000.0,36,Excellent,500.0,1,Minimal,1
+36,Self-employed,7.8,1073000.0,295000.0,48,Poor,6100.0,1,High,0
+39,Salaried,1.3,1810000.0,328000.0,48,Fair,0.0,0,High,0
+22,Salaried,3.8,288000.0,69000.0,36,No history,2500.0,1,Minimal,0
+31,Salaried,6.6,371000.0,113000.0,24,No history,2400.0,3,Low,0
+43,Salaried,9.2,2419000.0,1160000.0,48,Excellent,0.0,0,Moderate,0
+40,Self-employed,21.5,674000.0,392000.0,36,Good,0.0,0,Low,0
+51,Salaried,14.1,667000.0,114000.0,36,Excellent,5100.0,1,High,0
+39,Unemployed,1.6,181000.0,106000.0,12,Poor,0.0,0,Minimal,1
+64,Salaried,6.6,1212000.0,2453000.0,120,Poor,15800.0,2,Moderate,1
+30,Salaried,3.3,1367000.0,398000.0,24,Good,0.0,0,Moderate,0
+41,Self-employed,17.1,821000.0,350000.0,120,Fair,0.0,0,High,0
+18,Student,0.0,104000.0,77000.0,60,No history,0.0,0,,1
+24,Student,0.0,123000.0,127000.0,36,No history,800.0,2,Minimal,1
+53,Salaried,5.2,783000.0,235000.0,48,Fair,0.0,0,High,0
+28,Student,0.8,264000.0,65000.0,24,Good,2200.0,2,Minimal,1
+44,Salaried,10.7,750000.0,180000.0,12,Fair,11500.0,2,Moderate,1
+37,Self-employed,9.9,2016000.0,1933000.0,36,Fair,19700.0,3,High,1
+27,Unemployed,0.0,100000.0,84000.0,12,Good,2300.0,2,Minimal,1
+34,Self-employed,10.4,982000.0,110000.0,24,Fair,0.0,0,Low,0
+32,Self-employed,2.4,1812000.0,206000.0,12,Good,23100.0,2,High,0
+33,Salaried,15.0,1490000.0,307000.0,48,Fair,16200.0,2,High,0
+46,Self-employed,2.6,815000.0,141000.0,48,No history,0.0,0,Low,0
+45,Salaried,0.9,386000.0,235000.0,120,Excellent,3600.0,1,Low,0
+32,Salaried,2.1,429000.0,231000.0,24,Poor,8300.0,2,Moderate,0
+28,Salaried,3.8,597000.0,1012000.0,60,Fair,14400.0,5,Low,1
+41,Unemployed,0.0,187000.0,147000.0,48,Good,1500.0,1,Minimal,0
+37,Self-employed,18.0,676000.0,341000.0,12,Good,4300.0,2,Low,0
+49,Self-employed,16.2,338000.0,343000.0,36,Fair,6000.0,1,Low,0
+67,Retired,14.2,237000.0,61000.0,120,Poor,1700.0,1,Minimal,0
+47,Salaried,9.3,918000.0,170000.0,60,Excellent,4800.0,1,Moderate,0
+38,Salaried,11.0,1115000.0,531000.0,48,Fair,2600.0,1,High,0
+36,Salaried,10.9,317000.0,274000.0,60,Fair,1300.0,1,Minimal,0
+29,Unemployed,3.9,133000.0,21000.0,120,Good,500.0,2,Minimal,1
+28,Salaried,1.8,249000.0,209000.0,48,Poor,1200.0,2,Minimal,1
+27,Salaried,0.4,459000.0,377000.0,24,Fair,14500.0,3,Low,0
+34,Salaried,16.0,5340000.0,1787000.0,12,Excellent,30400.0,1,High,0
+33,Salaried,10.0,716000.0,373000.0,48,Poor,0.0,0,Moderate,0
+46,Salaried,9.2,565000.0,220000.0,24,Excellent,5500.0,4,Low,0
+34,Salaried,4.4,471000.0,231000.0,84,Poor,1800.0,1,Minimal,1
+36,Self-employed,4.7,349000.0,277000.0,120,Fair,5800.0,2,Minimal,1
